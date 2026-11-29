@@ -1,4312 +1,6394 @@
 [
  {
-  "id": "103rd-street",
-  "name": "103rd Street",
+  "id": "1-av-l",
+  "name": "1 Av",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line",
-   "Lexington Avenue Line"
+   "L"
   ],
   "mta_ids": [
-   "119",
-   "624",
-   "A18"
+   "L06"
   ],
-  "match": "exact"
+  "aliases": [
+   "first-avenue"
+  ]
  },
  {
-  "id": "103rd-street-corona-plaza",
-  "name": "103rd Street–Corona Plaza",
+  "id": "103-st-1",
+  "name": "103 St",
+  "borough": "Manhattan",
+  "lines": [
+   "1"
+  ],
+  "mta_ids": [
+   "119"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "103-st-4-6",
+  "name": "103 St",
+  "borough": "Manhattan",
+  "lines": [
+   "4",
+   "6"
+  ],
+  "mta_ids": [
+   "624"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "103-st-a-b-c",
+  "name": "103 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "B",
+   "C"
+  ],
+  "mta_ids": [
+   "A18"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "103-st-corona-plaza-7",
+  "name": "103 St-Corona Plaza",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "706"
   ],
-  "match": "exact"
+  "aliases": [
+   "103rd-street-corona-plaza"
+  ]
  },
  {
-  "id": "104th-street",
-  "name": "104th Street",
+  "id": "104-st-a",
+  "name": "104 St",
   "borough": "Queens",
   "lines": [
-   "Fulton Street Line",
-   "Jamaica Line"
+   "A"
   ],
   "mta_ids": [
-   "A63",
-   "J14"
+   "A63"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "110th-street",
-  "name": "110th Street",
+  "id": "104-st-j-z",
+  "name": "104 St",
+  "borough": "Queens",
+  "lines": [
+   "J",
+   "Z"
+  ],
+  "mta_ids": [
+   "J14"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "110-st-4-6",
+  "name": "110 St",
   "borough": "Manhattan",
   "lines": [
-   "Lexington Avenue Line"
+   "4",
+   "6"
   ],
   "mta_ids": [
    "623"
   ],
-  "match": "exact"
+  "aliases": [
+   "110th-street"
+  ]
  },
  {
-  "id": "110th-street-malcolm-x-plaza",
-  "name": "110th Street–Malcolm X Plaza",
+  "id": "110-st-malcolm-x-plaza-2-3",
+  "name": "110 St-Malcolm X Plaza",
   "borough": "Manhattan",
   "lines": [
-   "Lenox Avenue Line"
+   "2",
+   "3"
   ],
   "mta_ids": [
    "227"
   ],
-  "match": "exact"
+  "aliases": [
+   "110th-street-malcolm-x-plaza"
+  ]
  },
  {
-  "id": "111th-street",
-  "name": "111th Street",
+  "id": "111-st-7",
+  "name": "111 St",
   "borough": "Queens",
   "lines": [
-   "Flushing Line",
-   "Fulton Street Line",
-   "Jamaica Line"
+   "7"
   ],
   "mta_ids": [
-   "705",
-   "A64",
+   "705"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "111-st-a",
+  "name": "111 St",
+  "borough": "Queens",
+  "lines": [
+   "A"
+  ],
+  "mta_ids": [
+   "A64"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "111-st-j",
+  "name": "111 St",
+  "borough": "Queens",
+  "lines": [
+   "J"
+  ],
+  "mta_ids": [
    "J13"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "116th-street",
-  "name": "116th Street",
+  "id": "116-st-2-3",
+  "name": "116 St",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line",
-   "Lenox Avenue Line",
-   "Lexington Avenue Line"
+   "2",
+   "3"
   ],
   "mta_ids": [
-   "226",
-   "622",
-   "A16"
+   "226"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "116th-street-columbia-university",
-  "name": "116th Street–Columbia University",
+  "id": "116-st-4-6",
+  "name": "116 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "4",
+   "6"
+  ],
+  "mta_ids": [
+   "622"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "116-st-a-b-c",
+  "name": "116 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "B",
+   "C"
+  ],
+  "mta_ids": [
+   "A16"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "116-st-columbia-university-1",
+  "name": "116 St-Columbia University",
+  "borough": "Manhattan",
+  "lines": [
+   "1"
   ],
   "mta_ids": [
    "117"
   ],
-  "match": "exact"
+  "aliases": [
+   "116th-street-columbia-university"
+  ]
  },
  {
-  "id": "121st-street",
-  "name": "121st Street",
+  "id": "121-st-j-z",
+  "name": "121 St",
   "borough": "Queens",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "J12"
   ],
-  "match": "exact"
+  "aliases": [
+   "121st-street"
+  ]
  },
  {
-  "id": "125th-street",
-  "name": "125th Street",
+  "id": "125-st-1",
+  "name": "125 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line",
-   "Lenox Avenue Line",
-   "Lexington Avenue Line"
+   "1"
   ],
   "mta_ids": [
-   "116",
-   "225",
-   "621",
+   "116"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "125-st-2-3",
+  "name": "125 St",
+  "borough": "Manhattan",
+  "lines": [
+   "2",
+   "3"
+  ],
+  "mta_ids": [
+   "225"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "125-st-4-5-6",
+  "name": "125 St",
+  "borough": "Manhattan",
+  "lines": [
+   "4",
+   "5",
+   "6"
+  ],
+  "mta_ids": [
+   "621"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "125-st-a-b-c-d",
+  "name": "125 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "mta_ids": [
    "A15"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "135th-street",
-  "name": "135th Street",
+  "id": "135-st-2-3",
+  "name": "135 St",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line",
-   "Lenox Avenue Line"
+   "2",
+   "3"
   ],
   "mta_ids": [
-   "224",
-   "A14"
+   "224"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "137th-street-city-college",
-  "name": "137th Street–City College",
+  "id": "135-st-a-b-c",
+  "name": "135 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "A",
+   "B",
+   "C"
+  ],
+  "mta_ids": [
+   "A14"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "137-st-city-college-1",
+  "name": "137 St-City College",
+  "borough": "Manhattan",
+  "lines": [
+   "1"
   ],
   "mta_ids": [
    "115"
   ],
-  "match": "exact"
+  "aliases": [
+   "137th-street-city-college"
+  ]
  },
  {
-  "id": "138th-street-grand-concourse",
-  "name": "138th Street–Grand Concourse",
-  "borough": "The Bronx",
+  "id": "138-st-grand-concourse-4-5",
+  "name": "138 St-Grand Concourse",
+  "borough": "Bronx",
   "lines": [
-   "Jerome Avenue Line"
+   "4",
+   "5"
   ],
   "mta_ids": [
    "416"
   ],
-  "match": "exact"
+  "aliases": [
+   "138th-street-grand-concourse"
+  ]
  },
  {
-  "id": "145th-street",
-  "name": "145th Street",
+  "id": "14-st-6-av-1-2-3-f-l-m",
+  "name": "14 St / 6 Av",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Lenox Avenue Line"
-  ],
-  "mta_ids": [
-   "114",
-   "302",
-   "A12",
-   "D13"
-  ],
-  "match": "exact"
- },
- {
-  "id": "145th-street",
-  "name": "145th Street†",
-  "borough": "Manhattan",
-  "lines": [
-   "Eighth Avenue Line,Concourse Line"
-  ],
-  "mta_ids": [
-   "114",
-   "302",
-   "A12",
-   "D13"
-  ],
-  "match": "exact"
- },
- {
-  "id": "149th-street-hostos",
-  "name": "149th Street–Hostos",
-  "borough": "The Bronx",
-  "lines": [
-   "Jerome Avenue Line"
-  ],
-  "mta_ids": [
-   "222",
-   "415"
-  ],
-  "match": "exact"
- },
- {
-  "id": "14th-street-eighth-avenue",
-  "name": "14th Street/Eighth Avenue†",
-  "borough": "Manhattan",
-  "lines": [
-   "Eighth Avenue Line"
+   "1",
+   "2",
+   "3",
+   "F",
+   "L",
+   "M"
   ],
   "mta_ids": [
    "132",
-   "A31",
-   "D19"
+   "D19",
+   "L02"
   ],
-  "match": "approx"
+  "aliases": []
  },
  {
-  "id": "14th-street-sixth-avenue",
-  "name": "14th Street/Sixth Avenue",
+  "id": "14-st-8-av-a-c-e-l",
+  "name": "14 St / 8 Av",
   "borough": "Manhattan",
   "lines": [
-   "Sixth Avenue Line"
+   "A",
+   "C",
+   "E",
+   "L"
   ],
   "mta_ids": [
-   "132",
    "A31",
-   "D19"
+   "L01"
   ],
-  "match": "approx"
+  "aliases": []
  },
  {
-  "id": "14th-street-union-square",
-  "name": "14th Street–Union Square",
+  "id": "14-st-union-sq-4-5-6-l-n-q-r-w",
+  "name": "14 St-Union Sq",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line"
+   "4",
+   "5",
+   "6",
+   "L",
+   "N",
+   "Q",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "635",
    "L03",
    "R20"
   ],
-  "match": "exact"
+  "aliases": [
+   "14th-street-union-square"
+  ]
  },
  {
-  "id": "155th-street",
-  "name": "155th Street",
+  "id": "145-st-1",
+  "name": "145 St",
   "borough": "Manhattan",
   "lines": [
-   "Concourse Line",
-   "Eighth Avenue Line"
+   "1"
   ],
   "mta_ids": [
-   "A11",
-   "D12"
+   "114"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "157th-street",
-  "name": "157th Street",
+  "id": "145-st-3",
+  "name": "145 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "3"
   ],
   "mta_ids": [
-   "113"
+   "302"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "15th-street-prospect-park",
-  "name": "15th Street–Prospect Park",
+  "id": "145-st-a-b-c-d",
+  "name": "145 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "mta_ids": [
+   "A12",
+   "D13"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "149-st-hostos-2-4-5",
+  "name": "149 St-Hostos",
+  "borough": "Bronx",
+  "lines": [
+   "2",
+   "4",
+   "5"
+  ],
+  "mta_ids": [
+   "222",
+   "415"
+  ],
+  "aliases": [
+   "149th-street-hostos"
+  ]
+ },
+ {
+  "id": "15-st-prospect-park-f-g",
+  "name": "15 St-Prospect Park",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "F",
+   "G"
   ],
   "mta_ids": [
    "F25"
   ],
-  "match": "exact"
+  "aliases": [
+   "15th-street-prospect-park"
+  ]
  },
  {
-  "id": "161st-street-yankee-stadium",
-  "name": "161st Street–Yankee Stadium",
-  "borough": "The Bronx",
+  "id": "155-st-a-c",
+  "name": "155 St",
+  "borough": "Manhattan",
   "lines": [
-   "Concourse Line"
+   "A",
+   "C"
+  ],
+  "mta_ids": [
+   "A11"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "155-st-b-d",
+  "name": "155 St",
+  "borough": "Manhattan",
+  "lines": [
+   "B",
+   "D"
+  ],
+  "mta_ids": [
+   "D12"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "157-st-1",
+  "name": "157 St",
+  "borough": "Manhattan",
+  "lines": [
+   "1"
+  ],
+  "mta_ids": [
+   "113"
+  ],
+  "aliases": [
+   "157th-street"
+  ]
+ },
+ {
+  "id": "161-st-yankee-stadium-4-b-d",
+  "name": "161 St-Yankee Stadium",
+  "borough": "Bronx",
+  "lines": [
+   "4",
+   "B",
+   "D"
   ],
   "mta_ids": [
    "414",
    "D11"
   ],
-  "match": "exact"
+  "aliases": [
+   "161st-street-yankee-stadium"
+  ]
  },
  {
-  "id": "163rd-street-amsterdam-avenue",
-  "name": "163rd Street–Amsterdam Avenue",
+  "id": "163-st-amsterdam-av-a-c",
+  "name": "163 St-Amsterdam Av",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line"
+   "A",
+   "C"
   ],
   "mta_ids": [
    "A10"
   ],
-  "match": "exact"
+  "aliases": [
+   "163rd-street-amsterdam-avenue"
+  ]
  },
  {
-  "id": "167th-street",
-  "name": "167th Street",
-  "borough": "The Bronx",
+  "id": "167-st-4",
+  "name": "167 St",
+  "borough": "Bronx",
   "lines": [
-   "Concourse Line",
-   "Jerome Avenue Line"
+   "4"
   ],
   "mta_ids": [
-   "413",
+   "413"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "167-st-b-d",
+  "name": "167 St",
+  "borough": "Bronx",
+  "lines": [
+   "B",
+   "D"
+  ],
+  "mta_ids": [
    "D10"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "168th-street",
-  "name": "168th Street†",
+  "id": "168-st-washington-hts-168-st-1-a-c",
+  "name": "168 St-Washington Hts / 168 St",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line"
+   "1",
+   "A",
+   "C"
   ],
   "mta_ids": [
+   "112",
    "A09"
   ],
-  "match": "exact"
+  "aliases": [
+   "168th-street"
+  ]
  },
  {
-  "id": "169th-street",
-  "name": "169th Street",
+  "id": "169-st-e-f",
+  "name": "169 St",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F"
   ],
   "mta_ids": [
    "F02"
   ],
-  "match": "exact"
+  "aliases": [
+   "169th-street"
+  ]
  },
  {
-  "id": "170th-street",
-  "name": "170th Street",
-  "borough": "The Bronx",
+  "id": "170-st-4",
+  "name": "170 St",
+  "borough": "Bronx",
   "lines": [
-   "Concourse Line",
-   "Jerome Avenue Line"
+   "4"
   ],
   "mta_ids": [
-   "412",
-   "D09"
+   "412"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "174th-street",
-  "name": "174th Street",
-  "borough": "The Bronx",
+  "id": "170-st-b-d",
+  "name": "170 St",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "B",
+   "D"
+  ],
+  "mta_ids": [
+   "D09"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "174-st-2-5",
+  "name": "174 St",
+  "borough": "Bronx",
+  "lines": [
+   "2",
+   "5"
   ],
   "mta_ids": [
    "215"
   ],
-  "match": "exact"
+  "aliases": [
+   "174th-street"
+  ]
  },
  {
-  "id": "174th-175th-streets",
-  "name": "174th–175th Streets",
-  "borough": "The Bronx",
+  "id": "174-175-sts-b-d",
+  "name": "174-175 Sts",
+  "borough": "Bronx",
   "lines": [
-   "Concourse Line"
+   "B",
+   "D"
   ],
-  "mta_ids": [],
-  "match": "none"
+  "mta_ids": [
+   "D08"
+  ],
+  "aliases": []
  },
  {
-  "id": "175th-street",
-  "name": "175th Street",
+  "id": "175-st-a",
+  "name": "175 St",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line"
+   "A"
   ],
   "mta_ids": [
    "A07"
   ],
-  "match": "exact"
+  "aliases": [
+   "175th-street"
+  ]
  },
  {
-  "id": "176th-street",
-  "name": "176th Street",
-  "borough": "The Bronx",
+  "id": "176-st-4",
+  "name": "176 St",
+  "borough": "Bronx",
   "lines": [
-   "Jerome Avenue Line"
+   "4"
   ],
   "mta_ids": [
    "410"
   ],
-  "match": "exact"
+  "aliases": [
+   "176th-street"
+  ]
  },
  {
-  "id": "181st-street",
-  "name": "181st Street",
-  "borough": "Manhattan",
-  "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line"
-  ],
-  "mta_ids": [
-   "111",
-   "A06"
-  ],
-  "match": "exact"
- },
- {
-  "id": "182nd-183rd-streets",
-  "name": "182nd–183rd Streets",
-  "borough": "The Bronx",
-  "lines": [
-   "Concourse Line"
-  ],
-  "mta_ids": [],
-  "match": "none"
- },
- {
-  "id": "183rd-street",
-  "name": "183rd Street",
-  "borough": "The Bronx",
-  "lines": [
-   "Jerome Avenue Line"
-  ],
-  "mta_ids": [
-   "408"
-  ],
-  "match": "exact"
- },
- {
-  "id": "18th-avenue",
-  "name": "18th Avenue",
+  "id": "18-av-d",
+  "name": "18 Av",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line",
-   "Sea Beach Line",
-   "West End Line"
+   "D"
   ],
   "mta_ids": [
-   "B19",
-   "F30",
-   "N05"
+   "B19"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "18th-street",
-  "name": "18th Street",
+  "id": "18-av-f",
+  "name": "18 Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "F"
+  ],
+  "mta_ids": [
+   "F30"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "18-av-n-w",
+  "name": "18 Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "N",
+   "W"
+  ],
+  "mta_ids": [
+   "N05"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "18-st-1-2",
+  "name": "18 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1",
+   "2"
   ],
   "mta_ids": [
    "131"
   ],
-  "match": "exact"
+  "aliases": [
+   "18th-street"
+  ]
  },
  {
-  "id": "190th-street",
-  "name": "190th Street",
+  "id": "181-st-1",
+  "name": "181 St",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line"
+   "1"
+  ],
+  "mta_ids": [
+   "111"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "181-st-a",
+  "name": "181 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A"
+  ],
+  "mta_ids": [
+   "A06"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "182-183-sts-b-d",
+  "name": "182-183 Sts",
+  "borough": "Bronx",
+  "lines": [
+   "B",
+   "D"
+  ],
+  "mta_ids": [
+   "D06"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "183-st-4",
+  "name": "183 St",
+  "borough": "Bronx",
+  "lines": [
+   "4"
+  ],
+  "mta_ids": [
+   "408"
+  ],
+  "aliases": [
+   "183rd-street"
+  ]
+ },
+ {
+  "id": "190-st-a",
+  "name": "190 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A"
   ],
   "mta_ids": [
    "A05"
   ],
-  "match": "exact"
+  "aliases": [
+   "190th-street"
+  ]
  },
  {
-  "id": "191st-street",
-  "name": "191st Street",
+  "id": "191-st-1",
+  "name": "191 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1"
   ],
   "mta_ids": [
    "110"
   ],
-  "match": "exact"
+  "aliases": [
+   "191st-street"
+  ]
  },
  {
-  "id": "207th-street",
-  "name": "207th Street",
+  "id": "2-av-f",
+  "name": "2 Av",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "F"
+  ],
+  "mta_ids": [
+   "F14"
+  ],
+  "aliases": [
+   "second-avenue"
+  ]
+ },
+ {
+  "id": "20-av-d",
+  "name": "20 Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "D"
+  ],
+  "mta_ids": [
+   "B20"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "20-av-n-w",
+  "name": "20 Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "N",
+   "W"
+  ],
+  "mta_ids": [
+   "N06"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "207-st-1",
+  "name": "207 St",
+  "borough": "Manhattan",
+  "lines": [
+   "1"
   ],
   "mta_ids": [
    "108"
   ],
-  "match": "exact"
+  "aliases": [
+   "207th-street"
+  ]
  },
  {
-  "id": "20th-avenue",
-  "name": "20th Avenue",
-  "borough": "Brooklyn",
-  "lines": [
-   "Sea Beach Line",
-   "West End Line"
-  ],
-  "mta_ids": [
-   "B20",
-   "N06"
-  ],
-  "match": "exact"
- },
- {
-  "id": "215th-street",
-  "name": "215th Street",
-  "borough": "Manhattan",
-  "lines": [
-   "Broadway–Seventh Avenue Line"
-  ],
-  "mta_ids": [
-   "107"
-  ],
-  "match": "exact"
- },
- {
-  "id": "219th-street",
-  "name": "219th Street",
-  "borough": "The Bronx",
-  "lines": [
-   "White Plains Road Line"
-  ],
-  "mta_ids": [
-   "207"
-  ],
-  "match": "exact"
- },
- {
-  "id": "21st-street",
-  "name": "21st Street",
+  "id": "21-st-g",
+  "name": "21 St",
   "borough": "Queens",
   "lines": [
-   "Crosstown Line"
+   "G"
   ],
   "mta_ids": [
    "G24"
   ],
-  "match": "exact"
+  "aliases": [
+   "21st-street"
+  ]
  },
  {
-  "id": "21st-street-queensbridge",
-  "name": "21st Street–Queensbridge",
+  "id": "21-st-queensbridge-f-m",
+  "name": "21 St-Queensbridge",
   "borough": "Queens",
   "lines": [
-   "63rd Street Line"
+   "F",
+   "M"
   ],
   "mta_ids": [
    "B04"
   ],
-  "match": "exact"
+  "aliases": [
+   "21st-street-queensbridge"
+  ]
  },
  {
-  "id": "225th-street",
-  "name": "225th Street",
-  "borough": "The Bronx",
+  "id": "215-st-1",
+  "name": "215 St",
+  "borough": "Manhattan",
   "lines": [
-   "White Plains Road Line"
+   "1"
+  ],
+  "mta_ids": [
+   "107"
+  ],
+  "aliases": [
+   "215th-street"
+  ]
+ },
+ {
+  "id": "219-st-2-5",
+  "name": "219 St",
+  "borough": "Bronx",
+  "lines": [
+   "2",
+   "5"
+  ],
+  "mta_ids": [
+   "207"
+  ],
+  "aliases": [
+   "219th-street"
+  ]
+ },
+ {
+  "id": "225-st-2-5",
+  "name": "225 St",
+  "borough": "Bronx",
+  "lines": [
+   "2",
+   "5"
   ],
   "mta_ids": [
    "206"
   ],
-  "match": "exact"
+  "aliases": [
+   "225th-street"
+  ]
  },
  {
-  "id": "231st-street",
-  "name": "231st Street",
-  "borough": "The Bronx",
-  "lines": [
-   "Broadway–Seventh Avenue Line"
-  ],
-  "mta_ids": [
-   "104"
-  ],
-  "match": "exact"
- },
- {
-  "id": "233rd-street",
-  "name": "233rd Street",
-  "borough": "The Bronx",
-  "lines": [
-   "White Plains Road Line"
-  ],
-  "mta_ids": [
-   "205"
-  ],
-  "match": "exact"
- },
- {
-  "id": "238th-street",
-  "name": "238th Street",
-  "borough": "The Bronx",
-  "lines": [
-   "Broadway–Seventh Avenue Line"
-  ],
-  "mta_ids": [
-   "103"
-  ],
-  "match": "exact"
- },
- {
-  "id": "23rd-street",
-  "name": "23rd Street",
+  "id": "23-st-1-2",
+  "name": "23 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line",
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line",
-   "Sixth Avenue Line"
+   "1",
+   "2"
   ],
   "mta_ids": [
-   "130",
-   "A30",
-   "D18",
+   "130"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "23-st-a-c-e",
+  "name": "23 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "C",
+   "E"
+  ],
+  "mta_ids": [
+   "A30"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "23-st-f-m",
+  "name": "23 St",
+  "borough": "Manhattan",
+  "lines": [
+   "F",
+   "M"
+  ],
+  "mta_ids": [
+   "D18"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "23-st-n-q-r-w",
+  "name": "23 St",
+  "borough": "Manhattan",
+  "lines": [
+   "N",
+   "Q",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
    "R19"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "23rd-street-baruch-college",
-  "name": "23rd Street–Baruch College",
+  "id": "23-st-baruch-college-4-6",
+  "name": "23 St-Baruch College",
   "borough": "Manhattan",
   "lines": [
-   "Lexington Avenue Line"
+   "4",
+   "6"
   ],
   "mta_ids": [
    "634"
   ],
-  "match": "exact"
+  "aliases": [
+   "23rd-street-baruch-college"
+  ]
  },
  {
-  "id": "25th-avenue",
-  "name": "25th Avenue",
+  "id": "231-st-1",
+  "name": "231 St",
+  "borough": "Bronx",
+  "lines": [
+   "1"
+  ],
+  "mta_ids": [
+   "104"
+  ],
+  "aliases": [
+   "231st-street"
+  ]
+ },
+ {
+  "id": "233-st-2-5",
+  "name": "233 St",
+  "borough": "Bronx",
+  "lines": [
+   "2",
+   "5"
+  ],
+  "mta_ids": [
+   "205"
+  ],
+  "aliases": [
+   "233rd-street"
+  ]
+ },
+ {
+  "id": "238-st-1",
+  "name": "238 St",
+  "borough": "Bronx",
+  "lines": [
+   "1"
+  ],
+  "mta_ids": [
+   "103"
+  ],
+  "aliases": [
+   "238th-street"
+  ]
+ },
+ {
+  "id": "25-av-d",
+  "name": "25 Av",
   "borough": "Brooklyn",
   "lines": [
-   "West End Line"
+   "D"
   ],
   "mta_ids": [
    "B22"
   ],
-  "match": "exact"
+  "aliases": [
+   "25th-avenue"
+  ]
  },
  {
-  "id": "25th-street",
-  "name": "25th Street",
+  "id": "25-st-d-n-r-w",
+  "name": "25 St",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "D",
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "R35"
   ],
-  "match": "exact"
+  "aliases": [
+   "25th-street"
+  ]
  },
  {
-  "id": "28th-street",
-  "name": "28th Street",
+  "id": "28-st-1-2",
+  "name": "28 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line",
-   "Broadway–Seventh Avenue Line",
-   "Lexington Avenue Line"
+   "1",
+   "2"
   ],
   "mta_ids": [
-   "129",
-   "633",
-   "R18"
+   "129"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "30th-avenue",
-  "name": "30th Avenue",
+  "id": "28-st-4-6",
+  "name": "28 St",
+  "borough": "Manhattan",
+  "lines": [
+   "4",
+   "6"
+  ],
+  "mta_ids": [
+   "633"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "28-st-n-q-r-w",
+  "name": "28 St",
+  "borough": "Manhattan",
+  "lines": [
+   "N",
+   "Q",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
+   "R18"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "3-av-l",
+  "name": "3 Av",
+  "borough": "Manhattan",
+  "lines": [
+   "L"
+  ],
+  "mta_ids": [
+   "L05"
+  ],
+  "aliases": [
+   "third-avenue"
+  ]
+ },
+ {
+  "id": "3-av-138-st-6",
+  "name": "3 Av-138 St",
+  "borough": "Bronx",
+  "lines": [
+   "6"
+  ],
+  "mta_ids": [
+   "619"
+  ],
+  "aliases": [
+   "third-avenue-138th-street"
+  ]
+ },
+ {
+  "id": "3-av-149-st-2-5",
+  "name": "3 Av-149 St",
+  "borough": "Bronx",
+  "lines": [
+   "2",
+   "5"
+  ],
+  "mta_ids": [
+   "221"
+  ],
+  "aliases": [
+   "third-avenue-149th-street"
+  ]
+ },
+ {
+  "id": "30-av-n-w",
+  "name": "30 Av",
   "borough": "Queens",
   "lines": [
-   "Astoria Line"
+   "N",
+   "W"
   ],
   "mta_ids": [
    "R04"
   ],
-  "match": "exact"
+  "aliases": [
+   "30th-avenue"
+  ]
  },
  {
-  "id": "33rd-street",
-  "name": "33rd Street",
+  "id": "33-st-4-6",
+  "name": "33 St",
   "borough": "Manhattan",
   "lines": [
-   "Lexington Avenue Line"
+   "4",
+   "6"
   ],
   "mta_ids": [
    "632"
   ],
-  "match": "exact"
+  "aliases": [
+   "33rd-street"
+  ]
  },
  {
-  "id": "33rd-street-rawson-street",
-  "name": "33rd Street–Rawson Street",
+  "id": "33-st-rawson-st-7",
+  "name": "33 St-Rawson St",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "716"
   ],
-  "match": "exact"
+  "aliases": [
+   "33rd-street-rawson-street"
+  ]
  },
  {
-  "id": "34th-street-herald-square",
-  "name": "34th Street–Herald Square",
+  "id": "34-st-herald-sq-b-d-f-m-n-q-r-w",
+  "name": "34 St-Herald Sq",
   "borough": "Manhattan",
   "lines": [
-   "Sixth Avenue Line"
+   "B",
+   "D",
+   "F",
+   "M",
+   "N",
+   "Q",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "D17",
    "R17"
   ],
-  "match": "exact"
+  "aliases": [
+   "34th-street-herald-square"
+  ]
  },
  {
-  "id": "34th-street-hudson-yards",
-  "name": "34th Street–Hudson Yards†",
+  "id": "34-st-hudson-yards-7",
+  "name": "34 St-Hudson Yards",
   "borough": "Manhattan",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "726"
   ],
-  "match": "exact"
+  "aliases": [
+   "34th-street-hudson-yards"
+  ]
  },
  {
-  "id": "34th-street-penn-station",
-  "name": "34th Street–Penn Station",
+  "id": "34-st-penn-station-1-2-3",
+  "name": "34 St-Penn Station",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line"
+   "1",
+   "2",
+   "3"
   ],
   "mta_ids": [
-   "128",
-   "A28"
+   "128"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "36th-avenue",
-  "name": "36th Avenue",
+  "id": "34-st-penn-station-a-c-e",
+  "name": "34 St-Penn Station",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "C",
+   "E"
+  ],
+  "mta_ids": [
+   "A28"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "36-av-n-w",
+  "name": "36 Av",
   "borough": "Queens",
   "lines": [
-   "Astoria Line"
+   "N",
+   "W"
   ],
   "mta_ids": [
    "R06"
   ],
-  "match": "exact"
+  "aliases": [
+   "36th-avenue"
+  ]
  },
  {
-  "id": "36th-street",
-  "name": "36th Street",
+  "id": "36-st-d-n-r-w",
+  "name": "36 St",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line",
-   "Queens Boulevard Line"
+   "D",
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
-   "G20",
    "R36"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "39th-avenue",
-  "name": "39th Avenue",
+  "id": "36-st-e-f-m-r",
+  "name": "36 St",
   "borough": "Queens",
   "lines": [
-   "Astoria Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
-  "mta_ids": [],
-  "match": "none"
+  "mta_ids": [
+   "G20"
+  ],
+  "aliases": []
  },
  {
-  "id": "40th-street-lowery-street",
-  "name": "40th Street–Lowery Street",
+  "id": "39-av-dutch-kills-n-w",
+  "name": "39 Av-Dutch Kills",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "N",
+   "W"
+  ],
+  "mta_ids": [
+   "R08"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "4-av-9-st-d-f-g-n-r-w",
+  "name": "4 Av-9 St",
+  "borough": "Brooklyn",
+  "lines": [
+   "D",
+   "F",
+   "G",
+   "N",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
+   "F23",
+   "R33"
+  ],
+  "aliases": [
+   "fourth-avenue-ninth-street"
+  ]
+ },
+ {
+  "id": "40-st-lowery-st-7",
+  "name": "40 St-Lowery St",
+  "borough": "Queens",
+  "lines": [
+   "7"
   ],
   "mta_ids": [
    "715"
   ],
-  "match": "exact"
+  "aliases": [
+   "40th-street-lowery-street"
+  ]
  },
  {
-  "id": "42nd-street-bryant-park-fifth-avenue",
-  "name": "42nd Street–Bryant Park/Fifth Avenue",
-  "borough": "Manhattan",
-  "lines": [
-   "Sixth Avenue Line"
-  ],
-  "mta_ids": [],
-  "match": "none"
- },
- {
-  "id": "42nd-street-port-authority-bus-terminal",
-  "name": "42nd Street–Port Authority Bus Terminal",
-  "borough": "Manhattan",
-  "lines": [
-   "Eighth Avenue Line"
-  ],
-  "mta_ids": [
-   "A27"
-  ],
-  "match": "exact"
- },
- {
-  "id": "45th-street",
-  "name": "45th Street",
+  "id": "45-st-n-r-w",
+  "name": "45 St",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "R39"
   ],
-  "match": "exact"
+  "aliases": [
+   "45th-street"
+  ]
  },
  {
-  "id": "46th-street",
-  "name": "46th Street",
+  "id": "46-st-e-f-m-r",
+  "name": "46 St",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
    "G18"
   ],
-  "match": "exact"
+  "aliases": [
+   "46th-street"
+  ]
  },
  {
-  "id": "46th-street-bliss-street",
-  "name": "46th Street–Bliss Street",
+  "id": "46-st-bliss-st-7",
+  "name": "46 St-Bliss St",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "714"
   ],
-  "match": "exact"
+  "aliases": [
+   "46th-street-bliss-street"
+  ]
  },
  {
-  "id": "47th-50th-streets-rockefeller-center",
-  "name": "47th–50th Streets–Rockefeller Center",
+  "id": "47-50-sts-rockefeller-ctr-b-d-f-m",
+  "name": "47-50 Sts-Rockefeller Ctr",
   "borough": "Manhattan",
   "lines": [
-   "Sixth Avenue Line"
+   "B",
+   "D",
+   "F",
+   "M"
   ],
   "mta_ids": [
    "D15"
   ],
-  "match": "exact"
+  "aliases": [
+   "47th-50th-streets-rockefeller-center"
+  ]
  },
  {
-  "id": "49th-street",
-  "name": "49th Street",
+  "id": "49-st-n-q-r-w",
+  "name": "49 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line"
+   "N",
+   "Q",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "R15"
   ],
-  "match": "exact"
+  "aliases": [
+   "49th-street"
+  ]
  },
  {
-  "id": "50th-street",
-  "name": "50th Street",
+  "id": "5-av-42-st-bryant-pk-7-b-d-f-m",
+  "name": "5 Av / 42 St-Bryant Pk",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line,Queens Boulevard Line",
-   "West End Line"
+   "7",
+   "B",
+   "D",
+   "F",
+   "M"
   ],
   "mta_ids": [
-   "126",
-   "A25",
-   "B14"
+   "724",
+   "D16"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "52nd-street",
-  "name": "52nd Street",
+  "id": "5-av-53-st-e-f",
+  "name": "5 Av/53 St",
+  "borough": "Manhattan",
+  "lines": [
+   "E",
+   "F"
+  ],
+  "mta_ids": [
+   "F12"
+  ],
+  "aliases": [
+   "fifth-avenue-53rd-street"
+  ]
+ },
+ {
+  "id": "5-av-59-st-n-r-w",
+  "name": "5 Av/59 St",
+  "borough": "Manhattan",
+  "lines": [
+   "N",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
+   "R13"
+  ],
+  "aliases": [
+   "fifth-avenue-59th-street"
+  ]
+ },
+ {
+  "id": "50-st-1-2",
+  "name": "50 St",
+  "borough": "Manhattan",
+  "lines": [
+   "1",
+   "2"
+  ],
+  "mta_ids": [
+   "126"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "50-st-a-c-e",
+  "name": "50 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "C",
+   "E"
+  ],
+  "mta_ids": [
+   "A25"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "50-st-d",
+  "name": "50 St",
+  "borough": "Brooklyn",
+  "lines": [
+   "D"
+  ],
+  "mta_ids": [
+   "B14"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "51-st-lexington-av-53-st-4-6-e-f",
+  "name": "51 St / Lexington Av/53 St",
+  "borough": "Manhattan",
+  "lines": [
+   "4",
+   "6",
+   "E",
+   "F"
+  ],
+  "mta_ids": [
+   "630",
+   "F11"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "52-st-7",
+  "name": "52 St",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "713"
   ],
-  "match": "exact"
+  "aliases": [
+   "52nd-street"
+  ]
  },
  {
-  "id": "53rd-street",
-  "name": "53rd Street",
+  "id": "53-st-n-r-w",
+  "name": "53 St",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "R40"
   ],
-  "match": "exact"
+  "aliases": [
+   "53rd-street"
+  ]
  },
  {
-  "id": "55th-street",
-  "name": "55th Street",
+  "id": "55-st-d",
+  "name": "55 St",
   "borough": "Brooklyn",
   "lines": [
-   "West End Line"
+   "D"
   ],
   "mta_ids": [
    "B15"
   ],
-  "match": "exact"
+  "aliases": [
+   "55th-street"
+  ]
  },
  {
-  "id": "57th-street",
-  "name": "57th Street",
+  "id": "57-st-f-m",
+  "name": "57 St",
   "borough": "Manhattan",
   "lines": [
-   "Sixth Avenue Line"
+   "F",
+   "M"
   ],
   "mta_ids": [
    "B10"
   ],
-  "match": "exact"
+  "aliases": [
+   "57th-street"
+  ]
  },
  {
-  "id": "57th-street-seventh-avenue",
-  "name": "57th Street–Seventh Avenue",
+  "id": "57-st-7-av-n-q-r-w",
+  "name": "57 St-7 Av",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line"
+   "N",
+   "Q",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "R14"
   ],
-  "match": "exact"
+  "aliases": [
+   "57th-street-seventh-avenue"
+  ]
  },
  {
-  "id": "59th-street",
-  "name": "59th Street",
+  "id": "59-st-n-r-w",
+  "name": "59 St",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "N",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
+   "R41"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "59-st-lexington-av-63-st-lexington-av-59-st-4-5-6-f-m-n-q-r-w",
+  "name": "59 St / Lexington Av/63 St / Lexington Av/59 St",
+  "borough": "Manhattan",
+  "lines": [
+   "4",
+   "5",
+   "6",
+   "F",
+   "M",
+   "N",
+   "Q",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "629",
-   "R41"
+   "B08",
+   "R11"
   ],
-  "match": "exact"
+  "aliases": [
+   "lexington-avenue-59th-street"
+  ]
  },
  {
-  "id": "59th-street-columbus-circle",
-  "name": "59th Street–Columbus Circle",
+  "id": "59-st-columbus-circle-1-2-a-b-c-d",
+  "name": "59 St-Columbus Circle",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line"
+   "1",
+   "2",
+   "A",
+   "B",
+   "C",
+   "D"
   ],
   "mta_ids": [
    "125",
    "A24"
   ],
-  "match": "exact"
+  "aliases": [
+   "59th-street-columbus-circle"
+  ]
  },
  {
-  "id": "61st-street-woodside",
-  "name": "61st Street–Woodside",
+  "id": "61-st-woodside-7",
+  "name": "61 St-Woodside",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "712"
   ],
-  "match": "exact"
+  "aliases": [
+   "61st-street-woodside"
+  ]
  },
  {
-  "id": "62nd-street-new-utrecht-avenue",
-  "name": "62nd Street/New Utrecht Avenue",
+  "id": "62-st-new-utrecht-av-d-n-r-w",
+  "name": "62 St / New Utrecht Av",
   "borough": "Brooklyn",
   "lines": [
-   "Sea Beach Line"
+   "D",
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
-   "B16"
+   "B16",
+   "N04"
   ],
-  "match": "approx"
+  "aliases": []
  },
  {
-  "id": "63rd-drive-rego-park",
-  "name": "63rd Drive–Rego Park",
+  "id": "63-dr-rego-park-e-f-m-r",
+  "name": "63 Dr-Rego Park",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
    "G10"
   ],
-  "match": "exact"
+  "aliases": [
+   "63rd-drive-rego-park"
+  ]
  },
  {
-  "id": "65th-street",
-  "name": "65th Street",
+  "id": "65-st-e-f-m-r",
+  "name": "65 St",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
    "G15"
   ],
-  "match": "exact"
+  "aliases": [
+   "65th-street"
+  ]
  },
  {
-  "id": "66th-street-lincoln-center",
-  "name": "66th Street–Lincoln Center",
+  "id": "66-st-lincoln-center-1-2",
+  "name": "66 St-Lincoln Center",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1",
+   "2"
   ],
   "mta_ids": [
    "124"
   ],
-  "match": "exact"
+  "aliases": [
+   "66th-street-lincoln-center"
+  ]
  },
  {
-  "id": "67th-avenue",
-  "name": "67th Avenue",
+  "id": "67-av-e-f-m-r",
+  "name": "67 Av",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
    "G09"
   ],
-  "match": "exact"
+  "aliases": [
+   "67th-avenue"
+  ]
  },
  {
-  "id": "68th-street-hunter-college",
-  "name": "68th Street–Hunter College",
+  "id": "68-st-hunter-college-4-6",
+  "name": "68 St-Hunter College",
   "borough": "Manhattan",
   "lines": [
-   "Lexington Avenue Line"
+   "4",
+   "6"
   ],
   "mta_ids": [
    "628"
   ],
-  "match": "exact"
+  "aliases": [
+   "68th-street-hunter-college"
+  ]
  },
  {
-  "id": "69th-street",
-  "name": "69th Street",
+  "id": "69-st-7",
+  "name": "69 St",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "711"
   ],
-  "match": "exact"
+  "aliases": [
+   "69th-street"
+  ]
  },
  {
-  "id": "71st-street",
-  "name": "71st Street",
+  "id": "7-av-b-d-e",
+  "name": "7 Av",
+  "borough": "Manhattan",
+  "lines": [
+   "B",
+   "D",
+   "E"
+  ],
+  "mta_ids": [
+   "D14"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "7-av-b-q",
+  "name": "7 Av",
   "borough": "Brooklyn",
   "lines": [
-   "West End Line"
+   "B",
+   "Q"
+  ],
+  "mta_ids": [
+   "D25"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "7-av-f-g",
+  "name": "7 Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "F",
+   "G"
+  ],
+  "mta_ids": [
+   "F24"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "71-st-d",
+  "name": "71 St",
+  "borough": "Brooklyn",
+  "lines": [
+   "D"
   ],
   "mta_ids": [
    "B17"
   ],
-  "match": "exact"
+  "aliases": [
+   "71st-street"
+  ]
  },
  {
-  "id": "72nd-street",
-  "name": "72nd Street",
+  "id": "72-st-1-2-3",
+  "name": "72 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line",
-   "Second Avenue Line"
+   "1",
+   "2",
+   "3"
   ],
   "mta_ids": [
-   "123",
-   "A22",
-   "Q03"
+   "123"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "75th-avenue",
-  "name": "75th Avenue",
+  "id": "72-st-a-b-c",
+  "name": "72 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "B",
+   "C"
+  ],
+  "mta_ids": [
+   "A22"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "72-st-n-q-r",
+  "name": "72 St",
+  "borough": "Manhattan",
+  "lines": [
+   "N",
+   "Q",
+   "R"
+  ],
+  "mta_ids": [
+   "Q03"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "74-st-broadway-jackson-hts-roosevelt-av-7-e-f-m-r",
+  "name": "74 St-Broadway / Jackson Hts-Roosevelt Av",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "7",
+   "E",
+   "F",
+   "M",
+   "R"
+  ],
+  "mta_ids": [
+   "710",
+   "G14"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "75-av-e-f",
+  "name": "75 Av",
+  "borough": "Queens",
+  "lines": [
+   "E",
+   "F"
   ],
   "mta_ids": [
    "F07"
   ],
-  "match": "exact"
+  "aliases": [
+   "75th-avenue"
+  ]
  },
  {
-  "id": "75th-street-elderts-lane",
-  "name": "75th Street–Elderts Lane",
+  "id": "75-st-elderts-ln-j-z",
+  "name": "75 St-Elderts Ln",
   "borough": "Queens",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "J17"
   ],
-  "match": "exact"
+  "aliases": [
+   "75th-street-elderts-lane"
+  ]
  },
  {
-  "id": "77th-street",
-  "name": "77th Street",
-  "borough": "Brooklyn",
-  "lines": [
-   "Fourth Avenue Line",
-   "Lexington Avenue Line"
-  ],
-  "mta_ids": [
-   "627",
-   "R43"
-  ],
-  "match": "exact"
- },
- {
-  "id": "79th-street",
-  "name": "79th Street",
+  "id": "77-st-4-6",
+  "name": "77 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "West End Line"
+   "4",
+   "6"
   ],
   "mta_ids": [
-   "122",
-   "B18"
+   "627"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "80th-street",
-  "name": "80th Street",
+  "id": "77-st-r",
+  "name": "77 St",
+  "borough": "Brooklyn",
+  "lines": [
+   "R"
+  ],
+  "mta_ids": [
+   "R43"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "79-st-1-2",
+  "name": "79 St",
+  "borough": "Manhattan",
+  "lines": [
+   "1",
+   "2"
+  ],
+  "mta_ids": [
+   "122"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "79-st-d",
+  "name": "79 St",
+  "borough": "Brooklyn",
+  "lines": [
+   "D"
+  ],
+  "mta_ids": [
+   "B18"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "8-av-n-w",
+  "name": "8 Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "N",
+   "W"
+  ],
+  "mta_ids": [
+   "N02"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "8-st-nyu-n-q-r-w",
+  "name": "8 St-NYU",
+  "borough": "Manhattan",
+  "lines": [
+   "N",
+   "Q",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
+   "R21"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "80-st-a",
+  "name": "80 St",
   "borough": "Queens",
   "lines": [
-   "Fulton Street Line"
+   "A"
   ],
   "mta_ids": [
    "A59"
   ],
-  "match": "exact"
+  "aliases": [
+   "80th-street"
+  ]
  },
  {
-  "id": "81st-street-museum-of-natural-history",
-  "name": "81st Street–Museum of Natural History",
+  "id": "81-st-museum-of-natural-history-a-b-c",
+  "name": "81 St-Museum of Natural History",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line"
+   "A",
+   "B",
+   "C"
   ],
   "mta_ids": [
    "A21"
   ],
-  "match": "exact"
+  "aliases": [
+   "81st-street-museum-of-natural-history"
+  ]
  },
  {
-  "id": "82nd-street-jackson-heights",
-  "name": "82nd Street–Jackson Heights",
+  "id": "82-st-jackson-hts-7",
+  "name": "82 St-Jackson Hts",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "709"
   ],
-  "match": "exact"
+  "aliases": [
+   "82nd-street-jackson-heights"
+  ]
  },
  {
-  "id": "85th-street-forest-parkway",
-  "name": "85th Street–Forest Parkway",
+  "id": "85-st-forest-pkwy-j",
+  "name": "85 St-Forest Pkwy",
   "borough": "Queens",
   "lines": [
-   "Jamaica Line"
+   "J"
   ],
   "mta_ids": [
    "J16"
   ],
-  "match": "exact"
+  "aliases": [
+   "85th-street-forest-parkway"
+  ]
  },
  {
-  "id": "86th-street",
-  "name": "86th Street",
+  "id": "86-st-1-2",
+  "name": "86 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line",
-   "Fourth Avenue Line",
-   "Lexington Avenue Line",
-   "Sea Beach Line",
-   "Second Avenue Line"
+   "1",
+   "2"
   ],
   "mta_ids": [
-   "121",
-   "626",
-   "A20",
-   "N10",
-   "Q04",
-   "R44"
+   "121"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "88th-street",
-  "name": "88th Street",
+  "id": "86-st-4-5-6",
+  "name": "86 St",
+  "borough": "Manhattan",
+  "lines": [
+   "4",
+   "5",
+   "6"
+  ],
+  "mta_ids": [
+   "626"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "86-st-a-b-c",
+  "name": "86 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "B",
+   "C"
+  ],
+  "mta_ids": [
+   "A20"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "86-st-n-q-r",
+  "name": "86 St",
+  "borough": "Manhattan",
+  "lines": [
+   "N",
+   "Q",
+   "R"
+  ],
+  "mta_ids": [
+   "Q04"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "86-st-n-w",
+  "name": "86 St",
+  "borough": "Brooklyn",
+  "lines": [
+   "N",
+   "W"
+  ],
+  "mta_ids": [
+   "N10"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "86-st-r",
+  "name": "86 St",
+  "borough": "Brooklyn",
+  "lines": [
+   "R"
+  ],
+  "mta_ids": [
+   "R44"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "88-st-a",
+  "name": "88 St",
   "borough": "Queens",
   "lines": [
-   "Fulton Street Line"
+   "A"
   ],
   "mta_ids": [
    "A60"
   ],
-  "match": "exact"
+  "aliases": [
+   "88th-street"
+  ]
  },
  {
-  "id": "90th-street-elmhurst-avenue",
-  "name": "90th Street–Elmhurst Avenue",
+  "id": "9-av-d-r-w",
+  "name": "9 Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "D",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
+   "B12"
+  ],
+  "aliases": [
+   "ninth-avenue"
+  ]
+ },
+ {
+  "id": "90-st-elmhurst-av-7",
+  "name": "90 St-Elmhurst Av",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "708"
   ],
-  "match": "exact"
+  "aliases": [
+   "90th-street-elmhurst-avenue"
+  ]
  },
  {
-  "id": "96th-street",
-  "name": "96th Street",
+  "id": "96-st-1-2-3",
+  "name": "96 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line",
-   "Lexington Avenue Line"
+   "1",
+   "2",
+   "3"
   ],
   "mta_ids": [
-   "120",
-   "625",
-   "A19",
-   "Q05"
+   "120"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "96th-street",
-  "name": "96th Street†",
+  "id": "96-st-4-6",
+  "name": "96 St",
   "borough": "Manhattan",
   "lines": [
-   "Second Avenue Line"
+   "4",
+   "6"
   ],
   "mta_ids": [
-   "120",
-   "625",
-   "A19",
-   "Q05"
+   "625"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "alabama-avenue",
-  "name": "Alabama Avenue",
+  "id": "96-st-a-b-c",
+  "name": "96 St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "B",
+   "C"
+  ],
+  "mta_ids": [
+   "A19"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "96-st-n-q-r",
+  "name": "96 St",
+  "borough": "Manhattan",
+  "lines": [
+   "N",
+   "Q",
+   "R"
+  ],
+  "mta_ids": [
+   "Q05"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "alabama-av-j-z",
+  "name": "Alabama Av",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "J24"
   ],
-  "match": "exact"
+  "aliases": [
+   "alabama-avenue"
+  ]
  },
  {
-  "id": "allerton-avenue",
-  "name": "Allerton Avenue",
-  "borough": "The Bronx",
+  "id": "allerton-av-2-5",
+  "name": "Allerton Av",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "210"
   ],
-  "match": "exact"
+  "aliases": [
+   "allerton-avenue"
+  ]
  },
  {
-  "id": "aqueduct-racetrack",
+  "id": "annadale-sir",
+  "name": "Annadale",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S17"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "aqueduct-racetrack-a",
   "name": "Aqueduct Racetrack",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A"
   ],
   "mta_ids": [
    "H01"
   ],
-  "match": "exact"
+  "aliases": [
+   "aqueduct-racetrack"
+  ]
  },
  {
-  "id": "aqueduct-north-conduit-avenue",
-  "name": "Aqueduct–North Conduit Avenue",
+  "id": "aqueduct-n-conduit-av-a",
+  "name": "Aqueduct-N Conduit Av",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A"
   ],
   "mta_ids": [
    "H02"
   ],
-  "match": "exact"
+  "aliases": [
+   "aqueduct-north-conduit-avenue"
+  ]
  },
  {
-  "id": "astor-place",
-  "name": "Astor Place",
+  "id": "arthur-kill-sir",
+  "name": "Arthur Kill",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S11"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "astor-pl-4-6",
+  "name": "Astor Pl",
   "borough": "Manhattan",
   "lines": [
-   "Lexington Avenue Line"
+   "4",
+   "6"
   ],
   "mta_ids": [
    "636"
   ],
-  "match": "exact"
+  "aliases": [
+   "astor-place"
+  ]
  },
  {
-  "id": "astoria-boulevard",
-  "name": "Astoria Boulevard",
+  "id": "astoria-blvd-n-w",
+  "name": "Astoria Blvd",
   "borough": "Queens",
   "lines": [
-   "Astoria Line"
+   "N",
+   "W"
   ],
   "mta_ids": [
    "R03"
   ],
-  "match": "exact"
+  "aliases": [
+   "astoria-boulevard"
+  ]
  },
  {
-  "id": "astoria-ditmars-boulevard",
-  "name": "Astoria–Ditmars Boulevard†",
+  "id": "astoria-ditmars-blvd-n-w",
+  "name": "Astoria-Ditmars Blvd",
   "borough": "Queens",
   "lines": [
-   "Astoria Line"
+   "N",
+   "W"
   ],
   "mta_ids": [
    "R01"
   ],
-  "match": "exact"
+  "aliases": [
+   "astoria-ditmars-boulevard"
+  ]
  },
  {
-  "id": "atlantic-avenue",
-  "name": "Atlantic Avenue",
+  "id": "atlantic-av-l",
+  "name": "Atlantic Av",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L24"
   ],
-  "match": "exact"
+  "aliases": [
+   "atlantic-avenue"
+  ]
  },
  {
-  "id": "atlantic-avenue-barclays-center",
-  "name": "Atlantic Avenue–Barclays Center",
+  "id": "atlantic-av-barclays-ctr-2-3-4-5-b-d-n-q-r-w",
+  "name": "Atlantic Av-Barclays Ctr",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "2",
+   "3",
+   "4",
+   "5",
+   "B",
+   "D",
+   "N",
+   "Q",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "235",
    "D24",
    "R31"
   ],
-  "match": "exact"
+  "aliases": [
+   "atlantic-avenue-barclays-center"
+  ]
  },
  {
-  "id": "avenue-h",
+  "id": "avenue-h-q",
   "name": "Avenue H",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "Q"
   ],
   "mta_ids": [
    "D32"
   ],
-  "match": "exact"
+  "aliases": [
+   "avenue-h"
+  ]
  },
  {
-  "id": "avenue-i",
+  "id": "avenue-i-f",
   "name": "Avenue I",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "F"
   ],
   "mta_ids": [
    "F31"
   ],
-  "match": "exact"
+  "aliases": [
+   "avenue-i"
+  ]
  },
  {
-  "id": "avenue-j",
+  "id": "avenue-j-q",
   "name": "Avenue J",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "Q"
   ],
   "mta_ids": [
    "D33"
   ],
-  "match": "exact"
+  "aliases": [
+   "avenue-j"
+  ]
  },
  {
-  "id": "avenue-m",
+  "id": "avenue-m-q",
   "name": "Avenue M",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "Q"
   ],
   "mta_ids": [
    "D34"
   ],
-  "match": "exact"
+  "aliases": [
+   "avenue-m"
+  ]
  },
  {
-  "id": "avenue-n",
+  "id": "avenue-n-f",
   "name": "Avenue N",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "F"
   ],
   "mta_ids": [
    "F33"
   ],
-  "match": "exact"
+  "aliases": [
+   "avenue-n"
+  ]
  },
  {
-  "id": "avenue-p",
+  "id": "avenue-p-f",
   "name": "Avenue P",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "F"
   ],
   "mta_ids": [
    "F34"
   ],
-  "match": "exact"
+  "aliases": [
+   "avenue-p"
+  ]
  },
  {
-  "id": "avenue-u",
+  "id": "avenue-u-f",
   "name": "Avenue U",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line",
-   "Culver Line",
-   "Sea Beach Line"
+   "F"
   ],
   "mta_ids": [
-   "D37",
-   "F36",
-   "N09"
+   "F36"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "avenue-x",
+  "id": "avenue-u-n-w",
+  "name": "Avenue U",
+  "borough": "Brooklyn",
+  "lines": [
+   "N",
+   "W"
+  ],
+  "mta_ids": [
+   "N09"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "avenue-u-q",
+  "name": "Avenue U",
+  "borough": "Brooklyn",
+  "lines": [
+   "Q"
+  ],
+  "mta_ids": [
+   "D37"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "avenue-x-f",
   "name": "Avenue X",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "F"
   ],
   "mta_ids": [
    "F38"
   ],
-  "match": "exact"
+  "aliases": [
+   "avenue-x"
+  ]
  },
  {
-  "id": "bay-50th-street",
-  "name": "Bay 50th Street",
+  "id": "bay-50-st-d",
+  "name": "Bay 50 St",
   "borough": "Brooklyn",
   "lines": [
-   "West End Line"
+   "D"
   ],
   "mta_ids": [
    "B23"
   ],
-  "match": "exact"
+  "aliases": [
+   "bay-50th-street"
+  ]
  },
  {
-  "id": "bay-parkway",
-  "name": "Bay Parkway",
+  "id": "bay-pkwy-d-r-w",
+  "name": "Bay Pkwy",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line",
-   "Sea Beach Line",
-   "West End Line"
+   "D",
+   "R",
+   "W"
   ],
   "mta_ids": [
-   "B21",
-   "F32",
-   "N07"
+   "B21"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "bay-ridge-avenue",
-  "name": "Bay Ridge Avenue",
+  "id": "bay-pkwy-f",
+  "name": "Bay Pkwy",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "F"
+  ],
+  "mta_ids": [
+   "F32"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bay-pkwy-n-w",
+  "name": "Bay Pkwy",
+  "borough": "Brooklyn",
+  "lines": [
+   "N",
+   "W"
+  ],
+  "mta_ids": [
+   "N07"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "bay-ridge-av-r",
+  "name": "Bay Ridge Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "R"
   ],
   "mta_ids": [
    "R42"
   ],
-  "match": "exact"
+  "aliases": [
+   "bay-ridge-avenue"
+  ]
  },
  {
-  "id": "bay-ridge-95th-street",
-  "name": "Bay Ridge–95th Street†",
+  "id": "bay-ridge-95-st-r",
+  "name": "Bay Ridge-95 St",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "R"
   ],
   "mta_ids": [
    "R45"
   ],
-  "match": "exact"
+  "aliases": [
+   "bay-ridge-95th-street"
+  ]
  },
  {
-  "id": "baychester-avenue",
-  "name": "Baychester Avenue",
-  "borough": "The Bronx",
+  "id": "bay-terrace-sir",
+  "name": "Bay Terrace",
+  "borough": "Staten Island",
   "lines": [
-   "Dyre Avenue Line"
+   "SIR"
+  ],
+  "mta_ids": [
+   "S20"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "baychester-av-5",
+  "name": "Baychester Av",
+  "borough": "Bronx",
+  "lines": [
+   "5"
   ],
   "mta_ids": [
    "502"
   ],
-  "match": "exact"
+  "aliases": [
+   "baychester-avenue"
+  ]
  },
  {
-  "id": "beach-105th-street",
-  "name": "Beach 105th Street",
+  "id": "beach-105-st-a-s",
+  "name": "Beach 105 St",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A",
+   "S"
   ],
   "mta_ids": [
    "H14"
   ],
-  "match": "exact"
+  "aliases": [
+   "beach-105th-street"
+  ]
  },
  {
-  "id": "beach-25th-street",
-  "name": "Beach 25th Street",
+  "id": "beach-25-st-a",
+  "name": "Beach 25 St",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A"
   ],
   "mta_ids": [
    "H10"
   ],
-  "match": "exact"
+  "aliases": [
+   "beach-25th-street"
+  ]
  },
  {
-  "id": "beach-36th-street",
-  "name": "Beach 36th Street",
+  "id": "beach-36-st-a",
+  "name": "Beach 36 St",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A"
   ],
   "mta_ids": [
    "H09"
   ],
-  "match": "exact"
+  "aliases": [
+   "beach-36th-street"
+  ]
  },
  {
-  "id": "beach-44th-street",
-  "name": "Beach 44th Street",
+  "id": "beach-44-st-a",
+  "name": "Beach 44 St",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A"
   ],
   "mta_ids": [
    "H08"
   ],
-  "match": "exact"
+  "aliases": [
+   "beach-44th-street"
+  ]
  },
  {
-  "id": "beach-60th-street",
-  "name": "Beach 60th Street",
+  "id": "beach-60-st-a",
+  "name": "Beach 60 St",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A"
   ],
   "mta_ids": [
    "H07"
   ],
-  "match": "exact"
+  "aliases": [
+   "beach-60th-street"
+  ]
  },
  {
-  "id": "beach-67th-street",
-  "name": "Beach 67th Street",
+  "id": "beach-67-st-a",
+  "name": "Beach 67 St",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A"
   ],
   "mta_ids": [
    "H06"
   ],
-  "match": "exact"
+  "aliases": [
+   "beach-67th-street"
+  ]
  },
  {
-  "id": "beach-90th-street",
-  "name": "Beach 90th Street",
+  "id": "beach-90-st-a-s",
+  "name": "Beach 90 St",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A",
+   "S"
   ],
   "mta_ids": [
    "H12"
   ],
-  "match": "exact"
+  "aliases": [
+   "beach-90th-street"
+  ]
  },
  {
-  "id": "beach-98th-street",
-  "name": "Beach 98th Street",
+  "id": "beach-98-st-a-s",
+  "name": "Beach 98 St",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A",
+   "S"
   ],
   "mta_ids": [
    "H13"
   ],
-  "match": "exact"
+  "aliases": [
+   "beach-98th-street"
+  ]
  },
  {
-  "id": "bedford-avenue",
-  "name": "Bedford Avenue",
+  "id": "bedford-av-l",
+  "name": "Bedford Av",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L08"
   ],
-  "match": "exact"
+  "aliases": [
+   "bedford-avenue"
+  ]
  },
  {
-  "id": "bedford-park-boulevard",
-  "name": "Bedford Park Boulevard",
-  "borough": "The Bronx",
+  "id": "bedford-park-blvd-b-d",
+  "name": "Bedford Park Blvd",
+  "borough": "Bronx",
   "lines": [
-   "Concourse Line"
+   "B",
+   "D"
   ],
   "mta_ids": [
    "D03"
   ],
-  "match": "exact"
+  "aliases": [
+   "bedford-park-boulevard"
+  ]
  },
  {
-  "id": "bedford-park-boulevard-lehman-college",
-  "name": "Bedford Park Boulevard–Lehman College",
-  "borough": "The Bronx",
+  "id": "bedford-park-blvd-lehman-college-4",
+  "name": "Bedford Park Blvd-Lehman College",
+  "borough": "Bronx",
   "lines": [
-   "Jerome Avenue Line"
+   "4"
   ],
   "mta_ids": [
    "405"
   ],
-  "match": "exact"
+  "aliases": [
+   "bedford-park-boulevard-lehman-college"
+  ]
  },
  {
-  "id": "bedford-nostrand-avenues",
-  "name": "Bedford–Nostrand Avenues",
+  "id": "bedford-nostrand-avs-g",
+  "name": "Bedford-Nostrand Avs",
   "borough": "Brooklyn",
   "lines": [
-   "Crosstown Line"
+   "G"
   ],
   "mta_ids": [
    "G33"
   ],
-  "match": "exact"
+  "aliases": [
+   "bedford-nostrand-avenues"
+  ]
  },
  {
-  "id": "bergen-street",
-  "name": "Bergen Street",
+  "id": "bergen-st-2-3-4",
+  "name": "Bergen St",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line",
-   "Eastern Parkway Line"
+   "2",
+   "3",
+   "4"
   ],
   "mta_ids": [
-   "236",
-   "F20"
+   "236"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "beverley-road",
-  "name": "Beverley Road",
+  "id": "bergen-st-f-g",
+  "name": "Bergen St",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "F",
+   "G"
+  ],
+  "mta_ids": [
+   "F20"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "beverley-rd-q",
+  "name": "Beverley Rd",
+  "borough": "Brooklyn",
+  "lines": [
+   "Q"
   ],
   "mta_ids": [
    "D29"
   ],
-  "match": "exact"
+  "aliases": [
+   "beverley-road"
+  ]
  },
  {
-  "id": "beverly-road",
-  "name": "Beverly Road",
+  "id": "beverly-rd-2-5",
+  "name": "Beverly Rd",
   "borough": "Brooklyn",
   "lines": [
-   "Nostrand Avenue Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "245"
   ],
-  "match": "exact"
+  "aliases": [
+   "beverly-road"
+  ]
  },
  {
-  "id": "borough-hall-court-street",
-  "name": "Borough Hall/Court Street",
+  "id": "bleecker-st-broadway-lafayette-st-4-6-b-d-f-m",
+  "name": "Bleecker St / Broadway-Lafayette St",
+  "borough": "Manhattan",
+  "lines": [
+   "4",
+   "6",
+   "B",
+   "D",
+   "F",
+   "M"
+  ],
+  "mta_ids": [
+   "637",
+   "D21"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "borough-hall-court-st-2-3-4-5-n-r-w",
+  "name": "Borough Hall / Court St",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "2",
+   "3",
+   "4",
+   "5",
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "232",
-   "423"
+   "423",
+   "R28"
   ],
-  "match": "approx"
+  "aliases": []
  },
  {
-  "id": "bowery",
+  "id": "bowery-j-z",
   "name": "Bowery",
   "borough": "Manhattan",
   "lines": [
-   "Nassau Street Line"
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "M19"
   ],
-  "match": "exact"
+  "aliases": [
+   "bowery"
+  ]
  },
  {
-  "id": "bowling-green",
+  "id": "bowling-green-4-5",
   "name": "Bowling Green",
   "borough": "Manhattan",
   "lines": [
-   "Lexington Avenue Line"
+   "4",
+   "5"
   ],
   "mta_ids": [
    "420"
   ],
-  "match": "exact"
+  "aliases": [
+   "bowling-green"
+  ]
  },
  {
-  "id": "briarwood",
+  "id": "briarwood-e-f",
   "name": "Briarwood",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F"
   ],
   "mta_ids": [
    "F05"
   ],
-  "match": "exact"
+  "aliases": [
+   "briarwood"
+  ]
  },
  {
-  "id": "brighton-beach",
-  "name": "Brighton Beach†",
+  "id": "brighton-beach-b-q",
+  "name": "Brighton Beach",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "B",
+   "Q"
   ],
   "mta_ids": [
    "D40"
   ],
-  "match": "exact"
+  "aliases": [
+   "brighton-beach"
+  ]
  },
  {
-  "id": "broad-channel",
-  "name": "Broad Channel†",
+  "id": "broad-channel-a-s",
+  "name": "Broad Channel",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A",
+   "S"
   ],
   "mta_ids": [
    "H04"
   ],
-  "match": "exact"
+  "aliases": [
+   "broad-channel"
+  ]
  },
  {
-  "id": "broad-street",
-  "name": "Broad Street†",
+  "id": "broad-st-j-z",
+  "name": "Broad St",
   "borough": "Manhattan",
   "lines": [
-   "Nassau Street Line"
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "M23"
   ],
-  "match": "exact"
+  "aliases": [
+   "broad-street"
+  ]
  },
  {
-  "id": "broadway",
+  "id": "broadway-g",
+  "name": "Broadway",
+  "borough": "Brooklyn",
+  "lines": [
+   "G"
+  ],
+  "mta_ids": [
+   "G30"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "broadway-n-w",
   "name": "Broadway",
   "borough": "Queens",
   "lines": [
-   "Astoria Line",
-   "Crosstown Line"
+   "N",
+   "W"
   ],
   "mta_ids": [
-   "G30",
    "R05"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "broadway-junction",
+  "id": "broadway-junction-a-c-j-l-z",
   "name": "Broadway Junction",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "A",
+   "C",
+   "J",
+   "L",
+   "Z"
   ],
   "mta_ids": [
    "A51",
    "J27",
    "L22"
   ],
-  "match": "exact"
+  "aliases": [
+   "broadway-junction"
+  ]
  },
  {
-  "id": "broadway-lafayette-street-bleecker-street",
-  "name": "Broadway–Lafayette Street/Bleecker Street",
-  "borough": "Manhattan",
-  "lines": [
-   "Sixth Avenue Line"
-  ],
-  "mta_ids": [
-   "G30",
-   "R05"
-  ],
-  "match": "approx"
- },
- {
-  "id": "bronx-park-east",
+  "id": "bronx-park-east-2-5",
   "name": "Bronx Park East",
-  "borough": "The Bronx",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "212"
   ],
-  "match": "exact"
+  "aliases": [
+   "bronx-park-east"
+  ]
  },
  {
-  "id": "brook-avenue",
-  "name": "Brook Avenue",
-  "borough": "The Bronx",
+  "id": "brook-av-6",
+  "name": "Brook Av",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "618"
   ],
-  "match": "exact"
+  "aliases": [
+   "brook-avenue"
+  ]
  },
  {
-  "id": "brooklyn-bridge-city-hall-chambers-street",
-  "name": "Brooklyn Bridge–City Hall/Chambers Street†",
+  "id": "brooklyn-bridge-city-hall-chambers-st-4-5-6-j-z",
+  "name": "Brooklyn Bridge-City Hall / Chambers St",
   "borough": "Manhattan",
   "lines": [
-   "Lexington Avenue Line"
+   "4",
+   "5",
+   "6",
+   "J",
+   "Z"
   ],
-  "mta_ids": [],
-  "match": "none"
+  "mta_ids": [
+   "640",
+   "M21"
+  ],
+  "aliases": []
  },
  {
-  "id": "buhre-avenue",
-  "name": "Buhre Avenue",
-  "borough": "The Bronx",
+  "id": "buhre-av-6",
+  "name": "Buhre Av",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "602"
   ],
-  "match": "exact"
+  "aliases": [
+   "buhre-avenue"
+  ]
  },
  {
-  "id": "burke-avenue",
-  "name": "Burke Avenue",
-  "borough": "The Bronx",
+  "id": "burke-av-2-5",
+  "name": "Burke Av",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "209"
   ],
-  "match": "exact"
+  "aliases": [
+   "burke-avenue"
+  ]
  },
  {
-  "id": "burnside-avenue",
-  "name": "Burnside Avenue",
-  "borough": "The Bronx",
+  "id": "burnside-av-4",
+  "name": "Burnside Av",
+  "borough": "Bronx",
   "lines": [
-   "Jerome Avenue Line"
+   "4"
   ],
   "mta_ids": [
    "409"
   ],
-  "match": "exact"
+  "aliases": [
+   "burnside-avenue"
+  ]
  },
  {
-  "id": "bushwick-avenue-aberdeen-street",
-  "name": "Bushwick Avenue–Aberdeen Street",
+  "id": "bushwick-av-aberdeen-st-l",
+  "name": "Bushwick Av-Aberdeen St",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L21"
   ],
-  "match": "exact"
+  "aliases": [
+   "bushwick-avenue-aberdeen-street"
+  ]
  },
  {
-  "id": "canal-street",
-  "name": "Canal Street",
+  "id": "canal-st-1-2",
+  "name": "Canal St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line",
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line"
+   "1",
+   "2"
   ],
   "mta_ids": [
-   "135",
+   "135"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "canal-st-4-6-j-n-q-r-w-z",
+  "name": "Canal St",
+  "borough": "Manhattan",
+  "lines": [
+   "4",
+   "6",
+   "J",
+   "N",
+   "Q",
+   "R",
+   "W",
+   "Z"
+  ],
+  "mta_ids": [
    "639",
-   "A34",
    "M20",
    "Q01",
    "R23"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "canarsie-rockaway-parkway",
-  "name": "Canarsie–Rockaway Parkway†",
+  "id": "canal-st-a-c-e",
+  "name": "Canal St",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "C",
+   "E"
+  ],
+  "mta_ids": [
+   "A34"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "canarsie-rockaway-pkwy-l",
+  "name": "Canarsie-Rockaway Pkwy",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L29"
   ],
-  "match": "exact"
+  "aliases": [
+   "canarsie-rockaway-parkway"
+  ]
  },
  {
-  "id": "carroll-street",
-  "name": "Carroll Street",
+  "id": "carroll-st-f-g",
+  "name": "Carroll St",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "F",
+   "G"
   ],
   "mta_ids": [
    "F21"
   ],
-  "match": "exact"
+  "aliases": [
+   "carroll-street"
+  ]
  },
  {
-  "id": "castle-hill-avenue",
-  "name": "Castle Hill Avenue",
-  "borough": "The Bronx",
+  "id": "castle-hill-av-6",
+  "name": "Castle Hill Av",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "607"
   ],
-  "match": "exact"
+  "aliases": [
+   "castle-hill-avenue"
+  ]
  },
  {
-  "id": "cathedral-parkway-110th-street",
-  "name": "Cathedral Parkway–110th Street",
+  "id": "cathedral-pkwy-110-st-1",
+  "name": "Cathedral Pkwy (110 St)",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line"
+   "1"
   ],
   "mta_ids": [
-   "118",
-   "A17"
+   "118"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "central-avenue",
-  "name": "Central Avenue",
+  "id": "cathedral-pkwy-110-st-a-b-c",
+  "name": "Cathedral Pkwy (110 St)",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "B",
+   "C"
+  ],
+  "mta_ids": [
+   "A17"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "central-av-m",
+  "name": "Central Av",
   "borough": "Brooklyn",
   "lines": [
-   "Myrtle Avenue Line"
+   "M"
   ],
   "mta_ids": [
    "M10"
   ],
-  "match": "exact"
+  "aliases": [
+   "central-avenue"
+  ]
  },
  {
-  "id": "chambers-street",
-  "name": "Chambers Street",
+  "id": "chambers-st-1-2-3",
+  "name": "Chambers St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1",
+   "2",
+   "3"
   ],
   "mta_ids": [
-   "137",
-   "A36",
-   "M21"
+   "137"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "chambers-street-world-trade-center-park-place-cortlandt-street",
-  "name": "Chambers Street–World Trade Center/Park Place/Cortlandt Street†",
-  "borough": "Manhattan",
-  "lines": [
-   "Eighth Avenue Line"
-  ],
-  "mta_ids": [
-   "137",
-   "A36",
-   "M21"
-  ],
-  "match": "approx"
- },
- {
-  "id": "chauncey-street",
-  "name": "Chauncey Street",
+  "id": "chauncey-st-j-z",
+  "name": "Chauncey St",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "J28"
   ],
-  "match": "exact"
+  "aliases": [
+   "chauncey-street"
+  ]
  },
  {
-  "id": "christopher-street-stonewall",
-  "name": "Christopher Street–Stonewall",
+  "id": "christopher-st-stonewall-1-2",
+  "name": "Christopher St-Stonewall",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1",
+   "2"
   ],
   "mta_ids": [
    "133"
   ],
-  "match": "exact"
+  "aliases": [
+   "christopher-street-stonewall"
+  ]
  },
  {
-  "id": "church-avenue",
-  "name": "Church Avenue",
+  "id": "church-av-2-5",
+  "name": "Church Av",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line",
-   "Nostrand Avenue Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
-   "244",
-   "D28",
-   "F27"
+   "244"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "church-avenue",
-  "name": "Church Avenue†",
+  "id": "church-av-b-q",
+  "name": "Church Av",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "B",
+   "Q"
   ],
   "mta_ids": [
-   "244",
-   "D28",
-   "F27"
+   "D28"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "city-hall",
+  "id": "church-av-f-g",
+  "name": "Church Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "F",
+   "G"
+  ],
+  "mta_ids": [
+   "F27"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "city-hall-n-r-w",
   "name": "City Hall",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line"
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "R24"
   ],
-  "match": "exact"
+  "aliases": [
+   "city-hall"
+  ]
  },
  {
-  "id": "clark-street",
-  "name": "Clark Street",
+  "id": "clark-st-2-3",
+  "name": "Clark St",
   "borough": "Brooklyn",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "2",
+   "3"
   ],
   "mta_ids": [
    "231"
   ],
-  "match": "exact"
+  "aliases": [
+   "clark-street"
+  ]
  },
  {
-  "id": "classon-avenue",
-  "name": "Classon Avenue",
+  "id": "classon-av-g",
+  "name": "Classon Av",
   "borough": "Brooklyn",
   "lines": [
-   "Crosstown Line"
+   "G"
   ],
   "mta_ids": [
    "G34"
   ],
-  "match": "exact"
+  "aliases": [
+   "classon-avenue"
+  ]
  },
  {
-  "id": "cleveland-street",
-  "name": "Cleveland Street",
+  "id": "cleveland-st-j",
+  "name": "Cleveland St",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J"
   ],
   "mta_ids": [
    "J22"
   ],
-  "match": "exact"
+  "aliases": [
+   "cleveland-street"
+  ]
  },
  {
-  "id": "clinton-washington-avenues",
-  "name": "Clinton–Washington Avenues",
-  "borough": "Brooklyn",
+  "id": "clifton-sir",
+  "name": "Clifton",
+  "borough": "Staten Island",
   "lines": [
-   "Crosstown Line",
-   "Fulton Street Line"
+   "SIR"
   ],
   "mta_ids": [
-   "A44",
-   "G35"
+   "S28"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "cortelyou-road",
-  "name": "Cortelyou Road",
+  "id": "clinton-washington-avs-a-c",
+  "name": "Clinton-Washington Avs",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "A",
+   "C"
+  ],
+  "mta_ids": [
+   "A44"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "clinton-washington-avs-g",
+  "name": "Clinton-Washington Avs",
+  "borough": "Brooklyn",
+  "lines": [
+   "G"
+  ],
+  "mta_ids": [
+   "G35"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "coney-island-stillwell-av-d-f-n-q",
+  "name": "Coney Island-Stillwell Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "D",
+   "F",
+   "N",
+   "Q"
+  ],
+  "mta_ids": [
+   "D43"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "cortelyou-rd-q",
+  "name": "Cortelyou Rd",
+  "borough": "Brooklyn",
+  "lines": [
+   "Q"
   ],
   "mta_ids": [
    "D30"
   ],
-  "match": "exact"
+  "aliases": [
+   "cortelyou-road"
+  ]
  },
  {
-  "id": "court-square",
-  "name": "Court Square†",
+  "id": "court-sq-court-sq-23-st-7-e-f-g",
+  "name": "Court Sq / Court Sq-23 St",
   "borough": "Queens",
   "lines": [
-   "Crosstown Line"
+   "7",
+   "E",
+   "F",
+   "G"
   ],
   "mta_ids": [
    "719",
+   "F09",
    "G22"
   ],
-  "match": "exact"
+  "aliases": [
+   "court-square"
+  ]
  },
  {
-  "id": "crescent-street",
-  "name": "Crescent Street",
+  "id": "crescent-st-j-z",
+  "name": "Crescent St",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "J20"
   ],
-  "match": "exact"
+  "aliases": [
+   "crescent-street"
+  ]
  },
  {
-  "id": "crown-heights-utica-avenue",
-  "name": "Crown Heights–Utica Avenue†",
+  "id": "crown-hts-utica-av-2-3-4-5",
+  "name": "Crown Hts-Utica Av",
   "borough": "Brooklyn",
   "lines": [
-   "Eastern Parkway Line"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "mta_ids": [
    "250"
   ],
-  "match": "exact"
+  "aliases": [
+   "crown-heights-utica-avenue"
+  ]
  },
  {
-  "id": "cypress-avenue",
-  "name": "Cypress Avenue",
-  "borough": "The Bronx",
+  "id": "cypress-av-6",
+  "name": "Cypress Av",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "617"
   ],
-  "match": "exact"
+  "aliases": [
+   "cypress-avenue"
+  ]
  },
  {
-  "id": "cypress-hills",
+  "id": "cypress-hills-j",
   "name": "Cypress Hills",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J"
   ],
   "mta_ids": [
    "J19"
   ],
-  "match": "exact"
+  "aliases": [
+   "cypress-hills"
+  ]
  },
  {
-  "id": "dekalb-avenue",
-  "name": "DeKalb Avenue",
+  "id": "dekalb-av-b-d-n-q-r-w",
+  "name": "DeKalb Av",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line",
-   "Fourth Avenue Line,Brighton Line"
+   "B",
+   "D",
+   "N",
+   "Q",
+   "R",
+   "W"
   ],
   "mta_ids": [
-   "L16",
    "R30"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "delancey-street-essex-street",
-  "name": "Delancey Street/Essex Street",
+  "id": "dekalb-av-l",
+  "name": "DeKalb Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "L"
+  ],
+  "mta_ids": [
+   "L16"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "delancey-st-essex-st-f-j-m-z",
+  "name": "Delancey St-Essex St",
   "borough": "Manhattan",
   "lines": [
-   "Sixth Avenue Line"
+   "F",
+   "J",
+   "M",
+   "Z"
   ],
   "mta_ids": [
    "F15",
    "M18"
   ],
-  "match": "exact"
+  "aliases": [
+   "delancey-street-essex-street"
+  ]
  },
  {
-  "id": "ditmas-avenue",
-  "name": "Ditmas Avenue",
+  "id": "ditmas-av-f",
+  "name": "Ditmas Av",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "F"
   ],
   "mta_ids": [
    "F29"
   ],
-  "match": "exact"
+  "aliases": [
+   "ditmas-avenue"
+  ]
  },
  {
-  "id": "dyckman-street",
-  "name": "Dyckman Street",
+  "id": "dongan-hills-sir",
+  "name": "Dongan Hills",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S25"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dyckman-st-1",
+  "name": "Dyckman St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Eighth Avenue Line"
+   "1"
   ],
   "mta_ids": [
-   "109",
+   "109"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "dyckman-st-a",
+  "name": "Dyckman St",
+  "borough": "Manhattan",
+  "lines": [
+   "A"
+  ],
+  "mta_ids": [
    "A03"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "east-105th-street",
-  "name": "East 105th Street",
-  "borough": "Brooklyn",
+  "id": "e-143-st-st-mary-s-st-6",
+  "name": "E 143 St-St Mary's St",
+  "borough": "Bronx",
   "lines": [
-   "Canarsie Line"
-  ],
-  "mta_ids": [
-   "L28"
-  ],
-  "match": "exact"
- },
- {
-  "id": "east-143rd-street-st-mary-s-street",
-  "name": "East 143rd Street–St. Mary's Street",
-  "borough": "The Bronx",
-  "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "616"
   ],
-  "match": "exact"
+  "aliases": [
+   "east-143rd-street-st-mary-s-street"
+  ]
  },
  {
-  "id": "east-149th-street",
-  "name": "East 149th Street",
-  "borough": "The Bronx",
+  "id": "e-149-st-6",
+  "name": "E 149 St",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "615"
   ],
-  "match": "exact"
+  "aliases": [
+   "east-149th-street"
+  ]
  },
  {
-  "id": "east-180th-street",
-  "name": "East 180th Street",
-  "borough": "The Bronx",
+  "id": "e-180-st-2-5",
+  "name": "E 180 St",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "213"
   ],
-  "match": "exact"
+  "aliases": [
+   "east-180th-street"
+  ]
  },
  {
-  "id": "east-broadway",
+  "id": "east-105-st-l",
+  "name": "East 105 St",
+  "borough": "Brooklyn",
+  "lines": [
+   "L"
+  ],
+  "mta_ids": [
+   "L28"
+  ],
+  "aliases": [
+   "east-105th-street"
+  ]
+ },
+ {
+  "id": "east-broadway-f",
   "name": "East Broadway",
   "borough": "Manhattan",
   "lines": [
-   "Sixth Avenue Line"
+   "F"
   ],
   "mta_ids": [
    "F16"
   ],
-  "match": "exact"
+  "aliases": [
+   "east-broadway"
+  ]
  },
  {
-  "id": "eastchester-dyre-avenue",
-  "name": "Eastchester–Dyre Avenue†",
-  "borough": "The Bronx",
+  "id": "eastchester-dyre-av-5",
+  "name": "Eastchester-Dyre Av",
+  "borough": "Bronx",
   "lines": [
-   "Dyre Avenue Line"
+   "5"
   ],
   "mta_ids": [
    "501"
   ],
-  "match": "exact"
+  "aliases": [
+   "eastchester-dyre-avenue"
+  ]
  },
  {
-  "id": "eastern-parkway-brooklyn-museum",
-  "name": "Eastern Parkway–Brooklyn Museum",
+  "id": "eastern-pkwy-brooklyn-museum-2-3-4",
+  "name": "Eastern Pkwy-Brooklyn Museum",
   "borough": "Brooklyn",
   "lines": [
-   "Eastern Parkway Line"
+   "2",
+   "3",
+   "4"
   ],
   "mta_ids": [
    "238"
   ],
-  "match": "exact"
+  "aliases": [
+   "eastern-parkway-brooklyn-museum"
+  ]
  },
  {
-  "id": "eighth-avenue",
-  "name": "Eighth Avenue",
-  "borough": "Brooklyn",
+  "id": "elder-av-6",
+  "name": "Elder Av",
+  "borough": "Bronx",
   "lines": [
-   "Sea Beach Line"
-  ],
-  "mta_ids": [
-   "L01",
-   "N02"
-  ],
-  "match": "exact"
- },
- {
-  "id": "eighth-street-new-york-university",
-  "name": "Eighth Street–New York University",
-  "borough": "Manhattan",
-  "lines": [
-   "Broadway Line"
-  ],
-  "mta_ids": [],
-  "match": "none"
- },
- {
-  "id": "elder-avenue",
-  "name": "Elder Avenue",
-  "borough": "The Bronx",
-  "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "611"
   ],
-  "match": "exact"
+  "aliases": [
+   "elder-avenue"
+  ]
  },
  {
-  "id": "elmhurst-avenue",
-  "name": "Elmhurst Avenue",
+  "id": "elmhurst-av-e-f-m-r",
+  "name": "Elmhurst Av",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
    "G13"
   ],
-  "match": "exact"
+  "aliases": [
+   "elmhurst-avenue"
+  ]
  },
  {
-  "id": "euclid-avenue",
-  "name": "Euclid Avenue†",
+  "id": "eltingville-sir",
+  "name": "Eltingville",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S18"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "euclid-av-a-c",
+  "name": "Euclid Av",
   "borough": "Brooklyn",
   "lines": [
-   "Fulton Street Line"
+   "A",
+   "C"
   ],
   "mta_ids": [
    "A55"
   ],
-  "match": "exact"
+  "aliases": [
+   "euclid-avenue"
+  ]
  },
  {
-  "id": "far-rockaway-mott-avenue",
-  "name": "Far Rockaway–Mott Avenue†",
+  "id": "far-rockaway-mott-av-a",
+  "name": "Far Rockaway-Mott Av",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A"
   ],
   "mta_ids": [
    "H11"
   ],
-  "match": "exact"
+  "aliases": [
+   "far-rockaway-mott-avenue"
+  ]
  },
  {
-  "id": "fifth-avenue-53rd-street",
-  "name": "Fifth Avenue/53rd Street",
-  "borough": "Manhattan",
-  "lines": [
-   "Queens Boulevard Line"
-  ],
-  "mta_ids": [
-   "F12"
-  ],
-  "match": "exact"
- },
- {
-  "id": "fifth-avenue-59th-street",
-  "name": "Fifth Avenue–59th Street",
-  "borough": "Manhattan",
-  "lines": [
-   "Broadway Line"
-  ],
-  "mta_ids": [
-   "R13"
-  ],
-  "match": "exact"
- },
- {
-  "id": "first-avenue",
-  "name": "First Avenue",
-  "borough": "Manhattan",
-  "lines": [
-   "Canarsie Line"
-  ],
-  "mta_ids": [
-   "L06"
-  ],
-  "match": "exact"
- },
- {
-  "id": "flatbush-avenue-brooklyn-college",
-  "name": "Flatbush Avenue–Brooklyn College†",
+  "id": "flatbush-av-brooklyn-college-2-5",
+  "name": "Flatbush Av-Brooklyn College",
   "borough": "Brooklyn",
   "lines": [
-   "Nostrand Avenue Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "247"
   ],
-  "match": "exact"
+  "aliases": [
+   "flatbush-avenue-brooklyn-college"
+  ]
  },
  {
-  "id": "flushing-avenue",
-  "name": "Flushing Avenue",
+  "id": "flushing-av-g",
+  "name": "Flushing Av",
   "borough": "Brooklyn",
   "lines": [
-   "Crosstown Line",
-   "Jamaica Line"
+   "G"
   ],
   "mta_ids": [
-   "G31",
-   "M12"
+   "G31"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "flushing-main-street",
-  "name": "Flushing–Main Street†",
+  "id": "flushing-av-j-m",
+  "name": "Flushing Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "J",
+   "M"
+  ],
+  "mta_ids": [
+   "M12"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "flushing-main-st-7",
+  "name": "Flushing-Main St",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "701"
   ],
-  "match": "exact"
+  "aliases": [
+   "flushing-main-street"
+  ]
  },
  {
-  "id": "fordham-road",
-  "name": "Fordham Road",
-  "borough": "The Bronx",
+  "id": "fordham-rd-4",
+  "name": "Fordham Rd",
+  "borough": "Bronx",
   "lines": [
-   "Concourse Line",
-   "Jerome Avenue Line"
+   "4"
   ],
   "mta_ids": [
-   "407",
-   "D05"
+   "407"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "forest-avenue",
-  "name": "Forest Avenue",
+  "id": "fordham-rd-b-d",
+  "name": "Fordham Rd",
+  "borough": "Bronx",
+  "lines": [
+   "B",
+   "D"
+  ],
+  "mta_ids": [
+   "D05"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "forest-av-m",
+  "name": "Forest Av",
   "borough": "Queens",
   "lines": [
-   "Myrtle Avenue Line"
+   "M"
   ],
   "mta_ids": [
    "M05"
   ],
-  "match": "exact"
+  "aliases": [
+   "forest-avenue"
+  ]
  },
  {
-  "id": "forest-hills-71st-avenue",
-  "name": "Forest Hills–71st Avenue†",
+  "id": "forest-hills-71-av-e-f-m-r",
+  "name": "Forest Hills-71 Av",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
    "G08"
   ],
-  "match": "exact"
+  "aliases": [
+   "forest-hills-71st-avenue"
+  ]
  },
  {
-  "id": "fort-hamilton-parkway",
-  "name": "Fort Hamilton Parkway",
+  "id": "fort-hamilton-pkwy-d",
+  "name": "Fort Hamilton Pkwy",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line",
-   "Sea Beach Line",
-   "West End Line"
+   "D"
   ],
   "mta_ids": [
-   "B13",
-   "F26",
+   "B13"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "fort-hamilton-pkwy-f-g",
+  "name": "Fort Hamilton Pkwy",
+  "borough": "Brooklyn",
+  "lines": [
+   "F",
+   "G"
+  ],
+  "mta_ids": [
+   "F26"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "fort-hamilton-pkwy-n-w",
+  "name": "Fort Hamilton Pkwy",
+  "borough": "Brooklyn",
+  "lines": [
+   "N",
+   "W"
+  ],
+  "mta_ids": [
    "N03"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "fourth-avenue-ninth-street",
-  "name": "Fourth Avenue/Ninth Street",
+  "id": "franklin-av-a-c-s",
+  "name": "Franklin Av",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
-  ],
-  "mta_ids": [
-   "F23",
-   "R33"
-  ],
-  "match": "exact"
- },
- {
-  "id": "franklin-avenue-botanic-garden",
-  "name": "Franklin Avenue/Botanic Garden",
-  "borough": "Brooklyn",
-  "lines": [
-   "Eastern Parkway Line"
+   "A",
+   "C",
+   "S"
   ],
   "mta_ids": [
    "A45",
    "S01"
   ],
-  "match": "approx"
+  "aliases": [
+   "franklin-avenue"
+  ]
  },
  {
-  "id": "franklin-avenue",
-  "name": "Franklin Avenue†",
+  "id": "franklin-av-medgar-evers-college-botanic-garden-2-3-4-5-s",
+  "name": "Franklin Av-Medgar Evers College / Botanic Garden",
   "borough": "Brooklyn",
   "lines": [
-   "Franklin Avenue Line"
+   "2",
+   "3",
+   "4",
+   "5",
+   "S"
   ],
   "mta_ids": [
-   "A45",
-   "S01"
+   "239",
+   "S04"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "franklin-street",
-  "name": "Franklin Street",
+  "id": "franklin-st-1-2",
+  "name": "Franklin St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1",
+   "2"
   ],
   "mta_ids": [
    "136"
   ],
-  "match": "exact"
+  "aliases": [
+   "franklin-street"
+  ]
  },
  {
-  "id": "freeman-street",
-  "name": "Freeman Street",
-  "borough": "The Bronx",
+  "id": "freeman-st-2-5",
+  "name": "Freeman St",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "216"
   ],
-  "match": "exact"
+  "aliases": [
+   "freeman-street"
+  ]
  },
  {
-  "id": "fresh-pond-road",
-  "name": "Fresh Pond Road",
+  "id": "fresh-pond-rd-m",
+  "name": "Fresh Pond Rd",
   "borough": "Queens",
   "lines": [
-   "Myrtle Avenue Line"
+   "M"
   ],
   "mta_ids": [
    "M04"
   ],
-  "match": "exact"
+  "aliases": [
+   "fresh-pond-road"
+  ]
  },
  {
-  "id": "fulton-street",
-  "name": "Fulton Street",
+  "id": "fulton-st-2-3-4-5-a-c-j-z",
+  "name": "Fulton St",
   "borough": "Manhattan",
   "lines": [
-   "Crosstown Line",
-   "Eighth Avenue Line"
+   "2",
+   "3",
+   "4",
+   "5",
+   "A",
+   "C",
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "229",
    "418",
    "A38",
-   "G36",
    "M22"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "gates-avenue",
-  "name": "Gates Avenue",
+  "id": "fulton-st-g",
+  "name": "Fulton St",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "G"
+  ],
+  "mta_ids": [
+   "G36"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gates-av-j-z",
+  "name": "Gates Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "J30"
   ],
-  "match": "exact"
+  "aliases": [
+   "gates-avenue"
+  ]
  },
  {
-  "id": "graham-avenue",
-  "name": "Graham Avenue",
+  "id": "graham-av-l",
+  "name": "Graham Av",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L11"
   ],
-  "match": "exact"
+  "aliases": [
+   "graham-avenue"
+  ]
  },
  {
-  "id": "grand-army-plaza",
+  "id": "grand-army-plaza-2-3-4",
   "name": "Grand Army Plaza",
   "borough": "Brooklyn",
   "lines": [
-   "Eastern Parkway Line"
+   "2",
+   "3",
+   "4"
   ],
   "mta_ids": [
    "237"
   ],
-  "match": "exact"
+  "aliases": [
+   "grand-army-plaza"
+  ]
  },
  {
-  "id": "grand-avenue-newtown",
-  "name": "Grand Avenue–Newtown",
+  "id": "grand-av-newtown-e-f-m-r",
+  "name": "Grand Av-Newtown",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
    "G12"
   ],
-  "match": "exact"
+  "aliases": [
+   "grand-avenue-newtown"
+  ]
  },
  {
-  "id": "grand-central-42nd-street",
-  "name": "Grand Central–42nd Street†",
+  "id": "grand-central-42-st-4-5-6-7-s",
+  "name": "Grand Central-42 St",
   "borough": "Manhattan",
   "lines": [
-   "42nd Street Line"
+   "4",
+   "5",
+   "6",
+   "7",
+   "S"
   ],
   "mta_ids": [
    "631",
    "723",
    "901"
   ],
-  "match": "exact"
+  "aliases": [
+   "grand-central-42nd-street"
+  ]
  },
  {
-  "id": "grand-street",
-  "name": "Grand Street",
+  "id": "grand-st-b-d",
+  "name": "Grand St",
   "borough": "Manhattan",
   "lines": [
-   "Canarsie Line",
-   "Sixth Avenue Line"
+   "B",
+   "D"
   ],
   "mta_ids": [
-   "D22",
-   "L12"
+   "D22"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "grant-avenue",
-  "name": "Grant Avenue",
+  "id": "grand-st-l",
+  "name": "Grand St",
   "borough": "Brooklyn",
   "lines": [
-   "Fulton Street Line"
+   "L"
+  ],
+  "mta_ids": [
+   "L12"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "grant-av-a",
+  "name": "Grant Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "A"
   ],
   "mta_ids": [
    "A57"
   ],
-  "match": "exact"
+  "aliases": [
+   "grant-avenue"
+  ]
  },
  {
-  "id": "greenpoint-avenue",
-  "name": "Greenpoint Avenue",
+  "id": "grant-city-sir",
+  "name": "Grant City",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S23"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "grasmere-sir",
+  "name": "Grasmere",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S27"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "great-kills-sir",
+  "name": "Great Kills",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S19"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "greenpoint-av-g",
+  "name": "Greenpoint Av",
   "borough": "Brooklyn",
   "lines": [
-   "Crosstown Line"
+   "G"
   ],
   "mta_ids": [
    "G26"
   ],
-  "match": "exact"
+  "aliases": [
+   "greenpoint-avenue"
+  ]
  },
  {
-  "id": "gun-hill-road",
-  "name": "Gun Hill Road",
-  "borough": "The Bronx",
+  "id": "gun-hill-rd-2-5",
+  "name": "Gun Hill Rd",
+  "borough": "Bronx",
   "lines": [
-   "Dyre Avenue Line",
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
-   "208",
+   "208"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "gun-hill-rd-5",
+  "name": "Gun Hill Rd",
+  "borough": "Bronx",
+  "lines": [
+   "5"
+  ],
+  "mta_ids": [
    "503"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "halsey-street",
-  "name": "Halsey Street",
-  "borough": "Queens",
+  "id": "halsey-st-j",
+  "name": "Halsey St",
+  "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line",
-   "Jamaica Line"
+   "J"
   ],
   "mta_ids": [
-   "J29",
-   "L19"
+   "J29"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "harlem-148th-street",
-  "name": "Harlem–148th Street†",
+  "id": "halsey-st-l",
+  "name": "Halsey St",
+  "borough": "Queens",
+  "lines": [
+   "L"
+  ],
+  "mta_ids": [
+   "L19"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "harlem-148-st-3",
+  "name": "Harlem-148 St",
   "borough": "Manhattan",
   "lines": [
-   "Lenox Avenue Line"
+   "3"
   ],
   "mta_ids": [
    "301"
   ],
-  "match": "exact"
+  "aliases": [
+   "harlem-148th-street"
+  ]
  },
  {
-  "id": "hewes-street",
-  "name": "Hewes Street",
+  "id": "hewes-st-j-m",
+  "name": "Hewes St",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "M"
   ],
   "mta_ids": [
    "M14"
   ],
-  "match": "exact"
+  "aliases": [
+   "hewes-street"
+  ]
  },
  {
-  "id": "high-street",
-  "name": "High Street",
+  "id": "high-st-a-c",
+  "name": "High St",
   "borough": "Brooklyn",
   "lines": [
-   "Eighth Avenue Line"
+   "A",
+   "C"
   ],
   "mta_ids": [
    "A40"
   ],
-  "match": "exact"
+  "aliases": [
+   "high-street"
+  ]
  },
  {
-  "id": "houston-street",
-  "name": "Houston Street",
+  "id": "houston-st-1-2",
+  "name": "Houston St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1",
+   "2"
   ],
   "mta_ids": [
    "134"
   ],
-  "match": "exact"
+  "aliases": [
+   "houston-street"
+  ]
  },
  {
-  "id": "howard-beach-jfk-airport",
-  "name": "Howard Beach–JFK Airport",
+  "id": "howard-beach-jfk-airport-a",
+  "name": "Howard Beach-JFK Airport",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A"
   ],
   "mta_ids": [
    "H03"
   ],
-  "match": "exact"
+  "aliases": [
+   "howard-beach-jfk-airport"
+  ]
  },
  {
-  "id": "hoyt-street",
-  "name": "Hoyt Street",
+  "id": "hoyt-st-2-3",
+  "name": "Hoyt St",
   "borough": "Brooklyn",
   "lines": [
-   "Eastern Parkway Line"
+   "2",
+   "3"
   ],
   "mta_ids": [
    "233"
   ],
-  "match": "exact"
+  "aliases": [
+   "hoyt-street"
+  ]
  },
  {
-  "id": "hoyt-schermerhorn-streets",
-  "name": "Hoyt–Schermerhorn Streets",
+  "id": "hoyt-schermerhorn-sts-a-c-g",
+  "name": "Hoyt-Schermerhorn Sts",
   "borough": "Brooklyn",
   "lines": [
-   "Crosstown Line,Fulton Street Line"
+   "A",
+   "C",
+   "G"
   ],
   "mta_ids": [
    "A42"
   ],
-  "match": "exact"
+  "aliases": [
+   "hoyt-schermerhorn-streets"
+  ]
  },
  {
-  "id": "hunters-point-avenue",
-  "name": "Hunters Point Avenue",
+  "id": "huguenot-sir",
+  "name": "Huguenot",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S16"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "hunters-point-av-7",
+  "name": "Hunters Point Av",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "720"
   ],
-  "match": "exact"
+  "aliases": [
+   "hunters-point-avenue"
+  ]
  },
  {
-  "id": "hunts-point-avenue",
-  "name": "Hunts Point Avenue",
-  "borough": "The Bronx",
+  "id": "hunts-point-av-6",
+  "name": "Hunts Point Av",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "613"
   ],
-  "match": "exact"
+  "aliases": [
+   "hunts-point-avenue"
+  ]
  },
  {
-  "id": "intervale-avenue",
-  "name": "Intervale Avenue",
-  "borough": "The Bronx",
+  "id": "intervale-av-2-5",
+  "name": "Intervale Av",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "218"
   ],
-  "match": "exact"
+  "aliases": [
+   "intervale-avenue"
+  ]
  },
  {
-  "id": "inwood-207th-street",
-  "name": "Inwood–207th Street†",
+  "id": "inwood-207-st-a",
+  "name": "Inwood-207 St",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line"
+   "A"
   ],
   "mta_ids": [
    "A02"
   ],
-  "match": "exact"
+  "aliases": [
+   "inwood-207th-street"
+  ]
  },
  {
-  "id": "jackson-avenue",
-  "name": "Jackson Avenue",
-  "borough": "The Bronx",
+  "id": "jackson-av-2-5",
+  "name": "Jackson Av",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "220"
   ],
-  "match": "exact"
+  "aliases": [
+   "jackson-avenue"
+  ]
  },
  {
-  "id": "jackson-heights-roosevelt-avenue-74th-street",
-  "name": "Jackson Heights–Roosevelt Avenue/74th Street",
+  "id": "jamaica-center-york-college-e-j-z",
+  "name": "Jamaica Center-York College",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "E",
+   "J",
+   "Z"
   ],
-  "mta_ids": [],
-  "match": "none"
+  "mta_ids": [
+   "G05"
+  ],
+  "aliases": []
  },
  {
-  "id": "jamaica-179th-street",
-  "name": "Jamaica–179th Street†",
+  "id": "jamaica-179-st-e-f",
+  "name": "Jamaica-179 St",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F"
   ],
   "mta_ids": [
    "F01"
   ],
-  "match": "exact"
+  "aliases": [
+   "jamaica-179th-street"
+  ]
  },
  {
-  "id": "jamaica-van-wyck",
-  "name": "Jamaica–Van Wyck",
+  "id": "jamaica-van-wyck-e",
+  "name": "Jamaica-Van Wyck",
   "borough": "Queens",
   "lines": [
-   "Archer Avenue Line"
+   "E"
   ],
   "mta_ids": [
    "G07"
   ],
-  "match": "exact"
+  "aliases": [
+   "jamaica-van-wyck"
+  ]
  },
  {
-  "id": "jay-street-metrotech",
-  "name": "Jay Street–MetroTech",
+  "id": "jay-st-metrotech-a-c-f-n-r-w",
+  "name": "Jay St-MetroTech",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "A",
+   "C",
+   "F",
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "A41",
    "R29"
   ],
-  "match": "exact"
+  "aliases": [
+   "jay-street-metrotech"
+  ]
  },
  {
-  "id": "jefferson-street",
-  "name": "Jefferson Street",
+  "id": "jefferson-av-sir",
+  "name": "Jefferson Av",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S24"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "jefferson-st-l",
+  "name": "Jefferson St",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L15"
   ],
-  "match": "exact"
+  "aliases": [
+   "jefferson-street"
+  ]
  },
  {
-  "id": "junction-boulevard",
-  "name": "Junction Boulevard",
+  "id": "junction-blvd-7",
+  "name": "Junction Blvd",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "707"
   ],
-  "match": "exact"
+  "aliases": [
+   "junction-boulevard"
+  ]
  },
  {
-  "id": "junius-street",
-  "name": "Junius Street",
+  "id": "junius-st-livonia-av-2-3-4-5-l",
+  "name": "Junius St / Livonia Av",
   "borough": "Brooklyn",
   "lines": [
-   "New Lots Line"
+   "2",
+   "3",
+   "4",
+   "5",
+   "L"
   ],
   "mta_ids": [
-   "254"
+   "254",
+   "L26"
   ],
-  "match": "exact"
+  "aliases": [
+   "junius-street",
+   "livonia-avenue"
+  ]
  },
  {
-  "id": "kew-gardens-union-turnpike",
-  "name": "Kew Gardens–Union Turnpike",
+  "id": "kew-gardens-union-tpke-e-f",
+  "name": "Kew Gardens-Union Tpke",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F"
   ],
   "mta_ids": [
    "F06"
   ],
-  "match": "exact"
+  "aliases": [
+   "kew-gardens-union-turnpike"
+  ]
  },
  {
-  "id": "kings-highway",
-  "name": "Kings Highway",
+  "id": "kings-hwy-b-q",
+  "name": "Kings Hwy",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line",
-   "Culver Line",
-   "Sea Beach Line"
-  ],
-  "mta_ids": [],
-  "match": "none"
- },
- {
-  "id": "kingsbridge-road",
-  "name": "Kingsbridge Road",
-  "borough": "The Bronx",
-  "lines": [
-   "Concourse Line",
-   "Jerome Avenue Line"
+   "B",
+   "Q"
   ],
   "mta_ids": [
-   "406",
-   "D04"
+   "D35"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "kingston-avenue",
-  "name": "Kingston Avenue",
+  "id": "kings-hwy-f",
+  "name": "Kings Hwy",
   "borough": "Brooklyn",
   "lines": [
-   "Eastern Parkway Line"
+   "F"
+  ],
+  "mta_ids": [
+   "F35"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kings-hwy-n-w",
+  "name": "Kings Hwy",
+  "borough": "Brooklyn",
+  "lines": [
+   "N",
+   "W"
+  ],
+  "mta_ids": [
+   "N08"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kingsbridge-rd-4",
+  "name": "Kingsbridge Rd",
+  "borough": "Bronx",
+  "lines": [
+   "4"
+  ],
+  "mta_ids": [
+   "406"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kingsbridge-rd-b-d",
+  "name": "Kingsbridge Rd",
+  "borough": "Bronx",
+  "lines": [
+   "B",
+   "D"
+  ],
+  "mta_ids": [
+   "D04"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "kingston-av-2-3-4-5",
+  "name": "Kingston Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "mta_ids": [
    "249"
   ],
-  "match": "exact"
+  "aliases": [
+   "kingston-avenue"
+  ]
  },
  {
-  "id": "kingston-throop-avenues",
-  "name": "Kingston–Throop Avenues",
+  "id": "kingston-throop-avs-a-c",
+  "name": "Kingston-Throop Avs",
   "borough": "Brooklyn",
   "lines": [
-   "Fulton Street Line"
+   "A",
+   "C"
   ],
   "mta_ids": [
    "A47"
   ],
-  "match": "exact"
+  "aliases": [
+   "kingston-throop-avenues"
+  ]
  },
  {
-  "id": "knickerbocker-avenue",
-  "name": "Knickerbocker Avenue",
+  "id": "knickerbocker-av-m",
+  "name": "Knickerbocker Av",
   "borough": "Brooklyn",
   "lines": [
-   "Myrtle Avenue Line"
+   "M"
   ],
   "mta_ids": [
    "M09"
   ],
-  "match": "exact"
+  "aliases": [
+   "knickerbocker-avenue"
+  ]
  },
  {
-  "id": "kosciuszko-street",
-  "name": "Kosciuszko Street",
+  "id": "kosciuszko-st-j",
+  "name": "Kosciuszko St",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J"
   ],
   "mta_ids": [
    "J31"
   ],
-  "match": "exact"
+  "aliases": [
+   "kosciuszko-street"
+  ]
  },
  {
-  "id": "lafayette-avenue",
-  "name": "Lafayette Avenue",
+  "id": "lafayette-av-a-c",
+  "name": "Lafayette Av",
   "borough": "Brooklyn",
   "lines": [
-   "Fulton Street Line"
+   "A",
+   "C"
   ],
   "mta_ids": [
    "A43"
   ],
-  "match": "exact"
+  "aliases": [
+   "lafayette-avenue"
+  ]
  },
  {
-  "id": "lexington-avenue-51st-street",
-  "name": "Lexington Avenue/51st Street",
-  "borough": "Manhattan",
-  "lines": [
-   "Lexington Avenue Line"
-  ],
-  "mta_ids": [
-   "R11"
-  ],
-  "match": "exact"
- },
- {
-  "id": "lexington-avenue-59th-street",
-  "name": "Lexington Avenue/59th Street",
-  "borough": "Manhattan",
-  "lines": [
-   "Broadway Line"
-  ],
-  "mta_ids": [
-   "R11"
-  ],
-  "match": "exact"
- },
- {
-  "id": "liberty-avenue",
-  "name": "Liberty Avenue",
+  "id": "liberty-av-a-c",
+  "name": "Liberty Av",
   "borough": "Brooklyn",
   "lines": [
-   "Fulton Street Line"
+   "A",
+   "C"
   ],
   "mta_ids": [
    "A52"
   ],
-  "match": "exact"
+  "aliases": [
+   "liberty-avenue"
+  ]
  },
  {
-  "id": "livonia-avenue",
-  "name": "Livonia Avenue",
-  "borough": "Brooklyn",
+  "id": "longwood-av-6",
+  "name": "Longwood Av",
+  "borough": "Bronx",
   "lines": [
-   "Canarsie Line"
-  ],
-  "mta_ids": [
-   "L26"
-  ],
-  "match": "exact"
- },
- {
-  "id": "longwood-avenue",
-  "name": "Longwood Avenue",
-  "borough": "The Bronx",
-  "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "614"
   ],
-  "match": "exact"
+  "aliases": [
+   "longwood-avenue"
+  ]
  },
  {
-  "id": "lorimer-street",
-  "name": "Lorimer Street",
+  "id": "lorimer-st-j-m",
+  "name": "Lorimer St",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "M"
   ],
   "mta_ids": [
-   "L10",
    "M13"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "marble-hill-225th-street",
-  "name": "Marble Hill–225th Street",
+  "id": "marble-hill-225-st-1",
+  "name": "Marble Hill-225 St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1"
   ],
   "mta_ids": [
    "106"
   ],
-  "match": "exact"
+  "aliases": [
+   "marble-hill-225th-street"
+  ]
  },
  {
-  "id": "marcy-avenue",
-  "name": "Marcy Avenue",
+  "id": "marcy-av-j-m-z",
+  "name": "Marcy Av",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "M",
+   "Z"
   ],
   "mta_ids": [
    "M16"
   ],
-  "match": "exact"
+  "aliases": [
+   "marcy-avenue"
+  ]
  },
  {
-  "id": "metropolitan-avenue-lorimer-street",
-  "name": "Metropolitan Avenue/Lorimer Street",
+  "id": "metropolitan-av-lorimer-st-g-l",
+  "name": "Metropolitan Av / Lorimer St",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "G",
+   "L"
   ],
   "mta_ids": [
-   "G29"
+   "G29",
+   "L10"
   ],
-  "match": "approx"
+  "aliases": []
  },
  {
-  "id": "mets-willets-point",
-  "name": "Mets–Willets Point",
+  "id": "mets-willets-point-7",
+  "name": "Mets-Willets Point",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "702"
   ],
-  "match": "exact"
+  "aliases": [
+   "mets-willets-point"
+  ]
  },
  {
-  "id": "middle-village-metropolitan-avenue",
-  "name": "Middle Village–Metropolitan Avenue†",
+  "id": "middle-village-metropolitan-av-m",
+  "name": "Middle Village-Metropolitan Av",
   "borough": "Queens",
   "lines": [
-   "Myrtle Avenue Line"
+   "M"
   ],
   "mta_ids": [
    "M01"
   ],
-  "match": "exact"
+  "aliases": [
+   "middle-village-metropolitan-avenue"
+  ]
  },
  {
-  "id": "middletown-road",
-  "name": "Middletown Road",
-  "borough": "The Bronx",
+  "id": "middletown-rd-6",
+  "name": "Middletown Rd",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "603"
   ],
-  "match": "exact"
+  "aliases": [
+   "middletown-road"
+  ]
  },
  {
-  "id": "montrose-avenue",
-  "name": "Montrose Avenue",
+  "id": "montrose-av-l",
+  "name": "Montrose Av",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L13"
   ],
-  "match": "exact"
+  "aliases": [
+   "montrose-avenue"
+  ]
  },
  {
-  "id": "morgan-avenue",
-  "name": "Morgan Avenue",
+  "id": "morgan-av-l",
+  "name": "Morgan Av",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L14"
   ],
-  "match": "exact"
+  "aliases": [
+   "morgan-avenue"
+  ]
  },
  {
-  "id": "morris-park",
+  "id": "morris-park-5",
   "name": "Morris Park",
-  "borough": "The Bronx",
+  "borough": "Bronx",
   "lines": [
-   "Dyre Avenue Line"
+   "5"
   ],
   "mta_ids": [
    "505"
   ],
-  "match": "exact"
+  "aliases": [
+   "morris-park"
+  ]
  },
  {
-  "id": "morrison-avenue-soundview",
-  "name": "Morrison Avenue–Soundview",
-  "borough": "The Bronx",
+  "id": "morrison-av-soundview-6",
+  "name": "Morrison Av-Soundview",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "610"
   ],
-  "match": "exact"
+  "aliases": [
+   "morrison-avenue-soundview"
+  ]
  },
  {
-  "id": "mosholu-parkway",
-  "name": "Mosholu Parkway",
-  "borough": "The Bronx",
+  "id": "mosholu-pkwy-4",
+  "name": "Mosholu Pkwy",
+  "borough": "Bronx",
   "lines": [
-   "Jerome Avenue Line"
+   "4"
   ],
   "mta_ids": [
    "402"
   ],
-  "match": "exact"
+  "aliases": [
+   "mosholu-parkway"
+  ]
  },
  {
-  "id": "mount-eden-avenue",
-  "name": "Mount Eden Avenue",
-  "borough": "The Bronx",
+  "id": "mt-eden-av-4",
+  "name": "Mt Eden Av",
+  "borough": "Bronx",
   "lines": [
-   "Jerome Avenue Line"
+   "4"
   ],
-  "mta_ids": [],
-  "match": "none"
+  "mta_ids": [
+   "411"
+  ],
+  "aliases": []
  },
  {
-  "id": "myrtle-avenue",
-  "name": "Myrtle Avenue",
+  "id": "myrtle-av-j-m-z",
+  "name": "Myrtle Av",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "M",
+   "Z"
   ],
   "mta_ids": [
    "M11"
   ],
-  "match": "exact"
+  "aliases": [
+   "myrtle-avenue"
+  ]
  },
  {
-  "id": "myrtle-willoughby-avenues",
-  "name": "Myrtle–Willoughby Avenues",
+  "id": "myrtle-willoughby-avs-g",
+  "name": "Myrtle-Willoughby Avs",
   "borough": "Brooklyn",
   "lines": [
-   "Crosstown Line"
+   "G"
   ],
   "mta_ids": [
    "G32"
   ],
-  "match": "exact"
+  "aliases": [
+   "myrtle-willoughby-avenues"
+  ]
  },
  {
-  "id": "myrtle-wyckoff-avenues",
-  "name": "Myrtle–Wyckoff Avenues",
+  "id": "myrtle-wyckoff-avs-l-m",
+  "name": "Myrtle-Wyckoff Avs",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L",
+   "M"
   ],
   "mta_ids": [
    "L17",
    "M08"
   ],
-  "match": "exact"
+  "aliases": [
+   "myrtle-wyckoff-avenues"
+  ]
  },
  {
-  "id": "nassau-avenue",
-  "name": "Nassau Avenue",
+  "id": "nassau-av-g",
+  "name": "Nassau Av",
   "borough": "Brooklyn",
   "lines": [
-   "Crosstown Line"
+   "G"
   ],
   "mta_ids": [
    "G28"
   ],
-  "match": "exact"
+  "aliases": [
+   "nassau-avenue"
+  ]
  },
  {
-  "id": "neck-road",
-  "name": "Neck Road",
+  "id": "neck-rd-q",
+  "name": "Neck Rd",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "Q"
   ],
   "mta_ids": [
    "D38"
   ],
-  "match": "exact"
+  "aliases": [
+   "neck-road"
+  ]
  },
  {
-  "id": "neptune-avenue",
-  "name": "Neptune Avenue",
+  "id": "neptune-av-f",
+  "name": "Neptune Av",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "F"
   ],
   "mta_ids": [
    "F39"
   ],
-  "match": "exact"
+  "aliases": [
+   "neptune-avenue"
+  ]
  },
  {
-  "id": "nereid-avenue",
-  "name": "Nereid Avenue",
-  "borough": "The Bronx",
+  "id": "nereid-av-2-5",
+  "name": "Nereid Av",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "204"
   ],
-  "match": "exact"
+  "aliases": [
+   "nereid-avenue"
+  ]
  },
  {
-  "id": "nevins-street",
-  "name": "Nevins Street",
+  "id": "nevins-st-2-3-4-5",
+  "name": "Nevins St",
   "borough": "Brooklyn",
   "lines": [
-   "Eastern Parkway Line"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "mta_ids": [
    "234"
   ],
-  "match": "exact"
+  "aliases": [
+   "nevins-street"
+  ]
  },
  {
-  "id": "new-lots-avenue",
-  "name": "New Lots Avenue",
-  "borough": "Brooklyn",
+  "id": "new-dorp-sir",
+  "name": "New Dorp",
+  "borough": "Staten Island",
   "lines": [
-   "Canarsie Line"
+   "SIR"
   ],
   "mta_ids": [
-   "257",
-   "L27"
+   "S22"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "new-lots-avenue",
-  "name": "New Lots Avenue†",
+  "id": "new-lots-av-2-3-4-5",
+  "name": "New Lots Av",
   "borough": "Brooklyn",
   "lines": [
-   "New Lots Line"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "mta_ids": [
-   "257",
-   "L27"
+   "257"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "newkirk-avenue-little-haiti",
-  "name": "Newkirk Avenue–Little Haiti",
+  "id": "new-lots-av-l",
+  "name": "New Lots Av",
   "borough": "Brooklyn",
   "lines": [
-   "Nostrand Avenue Line"
+   "L"
+  ],
+  "mta_ids": [
+   "L27"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "newkirk-av-little-haiti-2-5",
+  "name": "Newkirk Av-Little Haiti",
+  "borough": "Brooklyn",
+  "lines": [
+   "2",
+   "5"
   ],
   "mta_ids": [
    "246"
   ],
-  "match": "exact"
+  "aliases": [
+   "newkirk-avenue-little-haiti"
+  ]
  },
  {
-  "id": "newkirk-plaza",
+  "id": "newkirk-plaza-b-q",
   "name": "Newkirk Plaza",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "B",
+   "Q"
   ],
   "mta_ids": [
    "D31"
   ],
-  "match": "exact"
+  "aliases": [
+   "newkirk-plaza"
+  ]
  },
  {
-  "id": "ninth-avenue",
-  "name": "Ninth Avenue",
-  "borough": "Brooklyn",
-  "lines": [
-   "West End Line"
-  ],
-  "mta_ids": [
-   "B12"
-  ],
-  "match": "exact"
- },
- {
-  "id": "northern-boulevard",
-  "name": "Northern Boulevard",
+  "id": "northern-blvd-e-f-m-r",
+  "name": "Northern Blvd",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
    "G16"
   ],
-  "match": "exact"
+  "aliases": [
+   "northern-boulevard"
+  ]
  },
  {
-  "id": "norwood-avenue",
-  "name": "Norwood Avenue",
+  "id": "norwood-av-j-z",
+  "name": "Norwood Av",
   "borough": "Brooklyn",
   "lines": [
-   "Jamaica Line"
+   "J",
+   "Z"
   ],
   "mta_ids": [
    "J21"
   ],
-  "match": "exact"
+  "aliases": [
+   "norwood-avenue"
+  ]
  },
  {
-  "id": "norwood-205th-street",
-  "name": "Norwood–205th Street†",
-  "borough": "The Bronx",
+  "id": "norwood-205-st-d",
+  "name": "Norwood-205 St",
+  "borough": "Bronx",
   "lines": [
-   "Concourse Line"
+   "D"
   ],
   "mta_ids": [
    "D01"
   ],
-  "match": "exact"
+  "aliases": [
+   "norwood-205th-street"
+  ]
  },
  {
-  "id": "nostrand-avenue",
-  "name": "Nostrand Avenue",
+  "id": "nostrand-av-2-3-4-5",
+  "name": "Nostrand Av",
   "borough": "Brooklyn",
   "lines": [
-   "Eastern Parkway Line",
-   "Fulton Street Line"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "mta_ids": [
-   "248",
-   "A46"
+   "248"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "ocean-parkway",
-  "name": "Ocean Parkway",
+  "id": "nostrand-av-a-c",
+  "name": "Nostrand Av",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "A",
+   "C"
+  ],
+  "mta_ids": [
+   "A46"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "oakwood-heights-sir",
+  "name": "Oakwood Heights",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S21"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ocean-pkwy-q",
+  "name": "Ocean Pkwy",
+  "borough": "Brooklyn",
+  "lines": [
+   "Q"
   ],
   "mta_ids": [
    "D41"
   ],
-  "match": "exact"
+  "aliases": [
+   "ocean-parkway"
+  ]
  },
  {
-  "id": "ozone-park-lefferts-boulevard",
-  "name": "Ozone Park–Lefferts Boulevard†",
+  "id": "old-town-sir",
+  "name": "Old Town",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S26"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ozone-park-lefferts-blvd-a",
+  "name": "Ozone Park-Lefferts Blvd",
   "borough": "Queens",
   "lines": [
-   "Fulton Street Line"
+   "A"
   ],
   "mta_ids": [
    "A65"
   ],
-  "match": "exact"
+  "aliases": [
+   "ozone-park-lefferts-boulevard"
+  ]
  },
  {
-  "id": "park-place",
-  "name": "Park Place",
+  "id": "park-pl-s",
+  "name": "Park Pl",
   "borough": "Brooklyn",
   "lines": [
-   "Franklin Avenue Line"
+   "S"
+  ],
+  "mta_ids": [
+   "S03"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "park-place-chambers-st-world-trade-center-cortlandt-st-2-3-a-c-e-n-r-w",
+  "name": "Park Place / Chambers St / World Trade Center / Cortlandt St",
+  "borough": "Manhattan",
+  "lines": [
+   "2",
+   "3",
+   "A",
+   "C",
+   "E",
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "228",
-   "S03"
+   "A36",
+   "E01",
+   "R25"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "parkchester",
+  "id": "parkchester-6",
   "name": "Parkchester",
-  "borough": "The Bronx",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "608"
   ],
-  "match": "exact"
+  "aliases": [
+   "parkchester"
+  ]
  },
  {
-  "id": "parkside-avenue",
-  "name": "Parkside Avenue",
+  "id": "parkside-av-q",
+  "name": "Parkside Av",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "Q"
   ],
   "mta_ids": [
    "D27"
   ],
-  "match": "exact"
+  "aliases": [
+   "parkside-avenue"
+  ]
  },
  {
-  "id": "parsons-boulevard",
-  "name": "Parsons Boulevard",
+  "id": "parsons-blvd-e-f",
+  "name": "Parsons Blvd",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F"
   ],
   "mta_ids": [
    "F03"
   ],
-  "match": "exact"
+  "aliases": [
+   "parsons-boulevard"
+  ]
  },
  {
-  "id": "pelham-bay-park",
-  "name": "Pelham Bay Park†",
-  "borough": "The Bronx",
+  "id": "pelham-bay-park-6",
+  "name": "Pelham Bay Park",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "601"
   ],
-  "match": "exact"
+  "aliases": [
+   "pelham-bay-park"
+  ]
  },
  {
-  "id": "pelham-parkway",
-  "name": "Pelham Parkway",
-  "borough": "The Bronx",
+  "id": "pelham-pkwy-2-5",
+  "name": "Pelham Pkwy",
+  "borough": "Bronx",
   "lines": [
-   "Dyre Avenue Line",
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
-   "211",
-   "504"
+   "211"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "pennsylvania-avenue",
-  "name": "Pennsylvania Avenue",
+  "id": "pelham-pkwy-5",
+  "name": "Pelham Pkwy",
+  "borough": "Bronx",
+  "lines": [
+   "5"
+  ],
+  "mta_ids": [
+   "504"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "pennsylvania-av-2-3-4-5",
+  "name": "Pennsylvania Av",
   "borough": "Brooklyn",
   "lines": [
-   "New Lots Line"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "mta_ids": [
    "255"
   ],
-  "match": "exact"
+  "aliases": [
+   "pennsylvania-avenue"
+  ]
  },
  {
-  "id": "president-street-medgar-evers-college",
-  "name": "President Street–Medgar Evers College",
+  "id": "pleasant-plains-sir",
+  "name": "Pleasant Plains",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S14"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "president-st-medgar-evers-college-2-5",
+  "name": "President St-Medgar Evers College",
   "borough": "Brooklyn",
   "lines": [
-   "Nostrand Avenue Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "241"
   ],
-  "match": "exact"
+  "aliases": [
+   "president-street-medgar-evers-college"
+  ]
  },
  {
-  "id": "prince-street",
-  "name": "Prince Street",
+  "id": "prince-st-n-q-r-w",
+  "name": "Prince St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line"
+   "N",
+   "Q",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "R22"
   ],
-  "match": "exact"
+  "aliases": [
+   "prince-street"
+  ]
  },
  {
-  "id": "prospect-avenue",
-  "name": "Prospect Avenue",
-  "borough": "Brooklyn",
+  "id": "prince-s-bay-sir",
+  "name": "Prince's Bay",
+  "borough": "Staten Island",
   "lines": [
-   "Fourth Avenue Line",
-   "White Plains Road Line"
+   "SIR"
   ],
   "mta_ids": [
-   "219",
-   "R34"
+   "S15"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "prospect-park",
-  "name": "Prospect Park†",
+  "id": "prospect-av-2-5",
+  "name": "Prospect Av",
+  "borough": "Bronx",
+  "lines": [
+   "2",
+   "5"
+  ],
+  "mta_ids": [
+   "219"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "prospect-av-d-n-r-w",
+  "name": "Prospect Av",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line,Franklin Avenue Line"
+   "D",
+   "N",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
+   "R34"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "prospect-park-b-q-s",
+  "name": "Prospect Park",
+  "borough": "Brooklyn",
+  "lines": [
+   "B",
+   "Q",
+   "S"
   ],
   "mta_ids": [
    "D26"
   ],
-  "match": "exact"
+  "aliases": [
+   "prospect-park"
+  ]
  },
  {
-  "id": "queens-plaza",
+  "id": "queens-plaza-e-f-r",
   "name": "Queens Plaza",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "R"
   ],
   "mta_ids": [
    "G21"
   ],
-  "match": "exact"
+  "aliases": [
+   "queens-plaza"
+  ]
  },
  {
-  "id": "ralph-avenue",
-  "name": "Ralph Avenue",
+  "id": "queensboro-plaza-7-n-w",
+  "name": "Queensboro Plaza",
+  "borough": "Queens",
+  "lines": [
+   "7",
+   "N",
+   "W"
+  ],
+  "mta_ids": [
+   "718",
+   "R09"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "ralph-av-a-c",
+  "name": "Ralph Av",
   "borough": "Brooklyn",
   "lines": [
-   "Fulton Street Line"
+   "A",
+   "C"
   ],
   "mta_ids": [
    "A49"
   ],
-  "match": "exact"
+  "aliases": [
+   "ralph-avenue"
+  ]
  },
  {
-  "id": "rector-street",
-  "name": "Rector Street",
+  "id": "rector-st-1",
+  "name": "Rector St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line",
-   "Broadway–Seventh Avenue Line"
+   "1"
   ],
   "mta_ids": [
-   "139",
+   "139"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rector-st-n-r-w",
+  "name": "Rector St",
+  "borough": "Manhattan",
+  "lines": [
+   "N",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
    "R26"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "rockaway-avenue",
-  "name": "Rockaway Avenue",
-  "borough": "Brooklyn",
+  "id": "richmond-valley-sir",
+  "name": "Richmond Valley",
+  "borough": "Staten Island",
   "lines": [
-   "Fulton Street Line",
-   "New Lots Line"
+   "SIR"
   ],
   "mta_ids": [
-   "253",
-   "A50"
+   "S13"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "rockaway-boulevard",
-  "name": "Rockaway Boulevard",
+  "id": "rockaway-av-2-3-4-5",
+  "name": "Rockaway Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "mta_ids": [
+   "253"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rockaway-av-a-c",
+  "name": "Rockaway Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "A",
+   "C"
+  ],
+  "mta_ids": [
+   "A50"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "rockaway-blvd-a",
+  "name": "Rockaway Blvd",
   "borough": "Queens",
   "lines": [
-   "Fulton Street Line"
+   "A"
   ],
   "mta_ids": [
    "A61"
   ],
-  "match": "exact"
+  "aliases": [
+   "rockaway-boulevard"
+  ]
  },
  {
-  "id": "rockaway-park-beach-116th-street",
-  "name": "Rockaway Park–Beach 116th Street†",
+  "id": "rockaway-park-beach-116-st-a-s",
+  "name": "Rockaway Park-Beach 116 St",
   "borough": "Queens",
   "lines": [
-   "Rockaway Line"
+   "A",
+   "S"
   ],
   "mta_ids": [
    "H15"
   ],
-  "match": "exact"
+  "aliases": [
+   "rockaway-park-beach-116th-street"
+  ]
  },
  {
-  "id": "roosevelt-island",
+  "id": "roosevelt-island-f-m",
   "name": "Roosevelt Island",
   "borough": "Manhattan",
   "lines": [
-   "63rd Street Line"
+   "F",
+   "M"
   ],
   "mta_ids": [
    "B06"
   ],
-  "match": "exact"
+  "aliases": [
+   "roosevelt-island"
+  ]
  },
  {
-  "id": "saratoga-avenue",
-  "name": "Saratoga Avenue",
+  "id": "saratoga-av-2-3-4-5",
+  "name": "Saratoga Av",
   "borough": "Brooklyn",
   "lines": [
-   "New Lots Line"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "mta_ids": [
    "252"
   ],
-  "match": "exact"
+  "aliases": [
+   "saratoga-avenue"
+  ]
  },
  {
-  "id": "second-avenue",
-  "name": "Second Avenue",
-  "borough": "Manhattan",
-  "lines": [
-   "Sixth Avenue Line"
-  ],
-  "mta_ids": [
-   "F14"
-  ],
-  "match": "exact"
- },
- {
-  "id": "seneca-avenue",
-  "name": "Seneca Avenue",
+  "id": "seneca-av-m",
+  "name": "Seneca Av",
   "borough": "Queens",
   "lines": [
-   "Myrtle Avenue Line"
+   "M"
   ],
   "mta_ids": [
    "M06"
   ],
-  "match": "exact"
+  "aliases": [
+   "seneca-avenue"
+  ]
  },
  {
-  "id": "seventh-avenue",
-  "name": "Seventh Avenue",
-  "borough": "Manhattan",
-  "lines": [
-   "Brighton Line",
-   "Culver Line",
-   "Sixth Avenue Line,Queens Boulevard Line"
-  ],
-  "mta_ids": [
-   "D14",
-   "D25",
-   "F24"
-  ],
-  "match": "exact"
- },
- {
-  "id": "sheepshead-bay",
+  "id": "sheepshead-bay-b-q",
   "name": "Sheepshead Bay",
   "borough": "Brooklyn",
   "lines": [
-   "Brighton Line"
+   "B",
+   "Q"
   ],
   "mta_ids": [
    "D39"
   ],
-  "match": "exact"
+  "aliases": [
+   "sheepshead-bay"
+  ]
  },
  {
-  "id": "shepherd-avenue",
-  "name": "Shepherd Avenue",
+  "id": "shepherd-av-a-c",
+  "name": "Shepherd Av",
   "borough": "Brooklyn",
   "lines": [
-   "Fulton Street Line"
+   "A",
+   "C"
   ],
   "mta_ids": [
    "A54"
   ],
-  "match": "exact"
+  "aliases": [
+   "shepherd-avenue"
+  ]
  },
  {
-  "id": "simpson-street",
-  "name": "Simpson Street",
-  "borough": "The Bronx",
+  "id": "simpson-st-2-5",
+  "name": "Simpson St",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "217"
   ],
-  "match": "exact"
+  "aliases": [
+   "simpson-street"
+  ]
  },
  {
-  "id": "smith-ninth-streets",
-  "name": "Smith–Ninth Streets",
+  "id": "smith-9-sts-f-g",
+  "name": "Smith-9 Sts",
   "borough": "Brooklyn",
   "lines": [
-   "Culver Line"
+   "F",
+   "G"
   ],
-  "mta_ids": [],
-  "match": "none"
+  "mta_ids": [
+   "F22"
+  ],
+  "aliases": []
  },
  {
-  "id": "south-ferry-whitehall-street",
-  "name": "South Ferry/Whitehall Street†",
+  "id": "south-ferry-1",
+  "name": "South Ferry",
   "borough": "Manhattan",
   "lines": [
-   "Broadway Line"
+   "1"
   ],
   "mta_ids": [
    "142"
   ],
-  "match": "approx"
+  "aliases": []
  },
  {
-  "id": "spring-street",
-  "name": "Spring Street",
+  "id": "spring-st-4-6",
+  "name": "Spring St",
   "borough": "Manhattan",
   "lines": [
-   "Eighth Avenue Line",
-   "Lexington Avenue Line"
+   "4",
+   "6"
   ],
   "mta_ids": [
-   "638",
-   "A33"
+   "638"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "st-lawrence-avenue",
-  "name": "St. Lawrence Avenue",
-  "borough": "The Bronx",
+  "id": "spring-st-a-c-e",
+  "name": "Spring St",
+  "borough": "Manhattan",
   "lines": [
-   "Pelham Line"
+   "A",
+   "C",
+   "E"
+  ],
+  "mta_ids": [
+   "A33"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "st-george-sir",
+  "name": "St George",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S31"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "st-lawrence-av-6",
+  "name": "St Lawrence Av",
+  "borough": "Bronx",
+  "lines": [
+   "6"
   ],
   "mta_ids": [
    "609"
   ],
-  "match": "exact"
+  "aliases": [
+   "st-lawrence-avenue"
+  ]
  },
  {
-  "id": "steinway-street",
-  "name": "Steinway Street",
+  "id": "stapleton-sir",
+  "name": "Stapleton",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S29"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "steinway-st-e-f-m-r",
+  "name": "Steinway St",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
    "G19"
   ],
-  "match": "exact"
+  "aliases": [
+   "steinway-street"
+  ]
  },
  {
-  "id": "sterling-street",
-  "name": "Sterling Street",
+  "id": "sterling-st-2-5",
+  "name": "Sterling St",
   "borough": "Brooklyn",
   "lines": [
-   "Nostrand Avenue Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "242"
   ],
-  "match": "exact"
+  "aliases": [
+   "sterling-street"
+  ]
  },
  {
-  "id": "sutphin-boulevard",
-  "name": "Sutphin Boulevard",
+  "id": "sutphin-blvd-e-f",
+  "name": "Sutphin Blvd",
   "borough": "Queens",
   "lines": [
-   "Queens Boulevard Line"
+   "E",
+   "F"
   ],
   "mta_ids": [
    "F04"
   ],
-  "match": "exact"
+  "aliases": [
+   "sutphin-boulevard"
+  ]
  },
  {
-  "id": "sutter-avenue",
-  "name": "Sutter Avenue",
+  "id": "sutphin-blvd-archer-av-jfk-airport-e-j-z",
+  "name": "Sutphin Blvd-Archer Av-JFK Airport",
+  "borough": "Queens",
+  "lines": [
+   "E",
+   "J",
+   "Z"
+  ],
+  "mta_ids": [
+   "G06"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "sutter-av-l",
+  "name": "Sutter Av",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L25"
   ],
-  "match": "exact"
+  "aliases": [
+   "sutter-avenue"
+  ]
  },
  {
-  "id": "sutter-avenue-rutland-road",
-  "name": "Sutter Avenue–Rutland Road",
+  "id": "sutter-av-rutland-rd-2-3-4-5",
+  "name": "Sutter Av-Rutland Rd",
   "borough": "Brooklyn",
   "lines": [
-   "New Lots Line"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "mta_ids": [
    "251"
   ],
-  "match": "exact"
+  "aliases": [
+   "sutter-avenue-rutland-road"
+  ]
  },
  {
-  "id": "third-avenue",
-  "name": "Third Avenue",
+  "id": "times-sq-42-st-42-st-port-authority-bus-terminal-1-2-3-7-a-c-e-n-q-r-s-w",
+  "name": "Times Sq-42 St / 42 St-Port Authority Bus Terminal",
   "borough": "Manhattan",
   "lines": [
-   "Canarsie Line"
-  ],
-  "mta_ids": [
-   "L05"
-  ],
-  "match": "exact"
- },
- {
-  "id": "third-avenue-138th-street",
-  "name": "Third Avenue–138th Street",
-  "borough": "The Bronx",
-  "lines": [
-   "Pelham Line"
-  ],
-  "mta_ids": [
-   "619"
-  ],
-  "match": "exact"
- },
- {
-  "id": "third-avenue-149th-street",
-  "name": "Third Avenue–149th Street",
-  "borough": "The Bronx",
-  "lines": [
-   "White Plains Road Line"
-  ],
-  "mta_ids": [
-   "221"
-  ],
-  "match": "exact"
- },
- {
-  "id": "times-square-42nd-street",
-  "name": "Times Square–42nd Street†",
-  "borough": "Manhattan",
-  "lines": [
-   "42nd Street Line"
+   "1",
+   "2",
+   "3",
+   "7",
+   "A",
+   "C",
+   "E",
+   "N",
+   "Q",
+   "R",
+   "S",
+   "W"
   ],
   "mta_ids": [
    "127",
    "725",
    "902",
+   "A27",
    "R16"
   ],
-  "match": "exact"
+  "aliases": [
+   "42nd-street-port-authority-bus-terminal",
+   "times-square-42nd-street"
+  ]
  },
  {
-  "id": "tremont-avenue",
-  "name": "Tremont Avenue",
-  "borough": "The Bronx",
+  "id": "tompkinsville-sir",
+  "name": "Tompkinsville",
+  "borough": "Staten Island",
   "lines": [
-   "Concourse Line"
+   "SIR"
+  ],
+  "mta_ids": [
+   "S30"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "tottenville-sir",
+  "name": "Tottenville",
+  "borough": "Staten Island",
+  "lines": [
+   "SIR"
+  ],
+  "mta_ids": [
+   "S09"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "tremont-av-b-d",
+  "name": "Tremont Av",
+  "borough": "Bronx",
+  "lines": [
+   "B",
+   "D"
   ],
   "mta_ids": [
    "D07"
   ],
-  "match": "exact"
+  "aliases": [
+   "tremont-avenue"
+  ]
  },
  {
-  "id": "union-street",
-  "name": "Union Street",
+  "id": "union-st-d-n-r-w",
+  "name": "Union St",
   "borough": "Brooklyn",
   "lines": [
-   "Fourth Avenue Line"
+   "D",
+   "N",
+   "R",
+   "W"
   ],
   "mta_ids": [
    "R32"
   ],
-  "match": "exact"
+  "aliases": [
+   "union-street"
+  ]
  },
  {
-  "id": "utica-avenue",
-  "name": "Utica Avenue",
+  "id": "utica-av-a-c",
+  "name": "Utica Av",
   "borough": "Brooklyn",
   "lines": [
-   "Fulton Street Line"
+   "A",
+   "C"
   ],
   "mta_ids": [
    "A48"
   ],
-  "match": "exact"
+  "aliases": [
+   "utica-avenue"
+  ]
  },
  {
-  "id": "van-cortlandt-park-242nd-street",
-  "name": "Van Cortlandt Park–242nd Street†",
-  "borough": "The Bronx",
+  "id": "van-cortlandt-park-242-st-1",
+  "name": "Van Cortlandt Park-242 St",
+  "borough": "Bronx",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1"
   ],
   "mta_ids": [
    "101"
   ],
-  "match": "exact"
+  "aliases": [
+   "van-cortlandt-park-242nd-street"
+  ]
  },
  {
-  "id": "van-siclen-avenue",
-  "name": "Van Siclen Avenue",
+  "id": "van-siclen-av-2-3-4-5",
+  "name": "Van Siclen Av",
   "borough": "Brooklyn",
   "lines": [
-   "Fulton Street Line",
-   "Jamaica Line",
-   "New Lots Line"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "mta_ids": [
-   "256",
-   "A53",
-   "J23"
+   "256"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "vernon-boulevard-jackson-avenue",
-  "name": "Vernon Boulevard–Jackson Avenue",
+  "id": "van-siclen-av-a-c",
+  "name": "Van Siclen Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "A",
+   "C"
+  ],
+  "mta_ids": [
+   "A53"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "van-siclen-av-j-z",
+  "name": "Van Siclen Av",
+  "borough": "Brooklyn",
+  "lines": [
+   "J",
+   "Z"
+  ],
+  "mta_ids": [
+   "J23"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "vernon-blvd-jackson-av-7",
+  "name": "Vernon Blvd-Jackson Av",
   "borough": "Queens",
   "lines": [
-   "Flushing Line"
+   "7"
   ],
   "mta_ids": [
    "721"
   ],
-  "match": "exact"
+  "aliases": [
+   "vernon-boulevard-jackson-avenue"
+  ]
  },
  {
-  "id": "wtc-cortlandt",
+  "id": "w-4-st-wash-sq-a-b-c-d-e-f-m",
+  "name": "W 4 St-Wash Sq",
+  "borough": "Manhattan",
+  "lines": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "M"
+  ],
+  "mta_ids": [
+   "A32",
+   "D20"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "w-8-st-ny-aquarium-f-q",
+  "name": "W 8 St-NY Aquarium",
+  "borough": "Brooklyn",
+  "lines": [
+   "F",
+   "Q"
+  ],
+  "mta_ids": [
+   "D42"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "wtc-cortlandt-1",
   "name": "WTC Cortlandt",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line"
+   "1"
   ],
   "mta_ids": [
    "138"
   ],
-  "match": "exact"
+  "aliases": [
+   "wtc-cortlandt"
+  ]
  },
  {
-  "id": "wakefield-241st-street",
-  "name": "Wakefield–241st Street†",
-  "borough": "The Bronx",
+  "id": "wakefield-241-st-2",
+  "name": "Wakefield-241 St",
+  "borough": "Bronx",
   "lines": [
-   "White Plains Road Line"
+   "2"
   ],
   "mta_ids": [
    "201"
   ],
-  "match": "exact"
+  "aliases": [
+   "wakefield-241st-street"
+  ]
  },
  {
-  "id": "wall-street",
-  "name": "Wall Street",
+  "id": "wall-st-2-3",
+  "name": "Wall St",
   "borough": "Manhattan",
   "lines": [
-   "Broadway–Seventh Avenue Line",
-   "Lexington Avenue Line"
+   "2",
+   "3"
   ],
   "mta_ids": [
-   "230",
-   "419"
+   "230"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "west-farms-square-east-tremont-avenue",
-  "name": "West Farms Square–East Tremont Avenue",
-  "borough": "The Bronx",
+  "id": "wall-st-4-5",
+  "name": "Wall St",
+  "borough": "Manhattan",
   "lines": [
-   "White Plains Road Line"
+   "4",
+   "5"
+  ],
+  "mta_ids": [
+   "419"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "west-farms-sq-e-tremont-av-2-5",
+  "name": "West Farms Sq-E Tremont Av",
+  "borough": "Bronx",
+  "lines": [
+   "2",
+   "5"
   ],
   "mta_ids": [
    "214"
   ],
-  "match": "exact"
+  "aliases": [
+   "west-farms-square-east-tremont-avenue"
+  ]
  },
  {
-  "id": "west-fourth-street-washington-square",
-  "name": "West Fourth Street–Washington Square",
-  "borough": "Manhattan",
+  "id": "westchester-sq-e-tremont-av-6",
+  "name": "Westchester Sq-E Tremont Av",
+  "borough": "Bronx",
   "lines": [
-   "Sixth Avenue Line,Eighth Avenue Line"
-  ],
-  "mta_ids": [],
-  "match": "none"
- },
- {
-  "id": "westchester-square-east-tremont-avenue",
-  "name": "Westchester Square–East Tremont Avenue",
-  "borough": "The Bronx",
-  "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "604"
   ],
-  "match": "exact"
+  "aliases": [
+   "westchester-square-east-tremont-avenue"
+  ]
  },
  {
-  "id": "whitlock-avenue",
-  "name": "Whitlock Avenue",
-  "borough": "The Bronx",
+  "id": "whitehall-st-south-ferry-n-r-w",
+  "name": "Whitehall St-South Ferry",
+  "borough": "Manhattan",
   "lines": [
-   "Pelham Line"
+   "N",
+   "R",
+   "W"
+  ],
+  "mta_ids": [
+   "R27"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "whitlock-av-6",
+  "name": "Whitlock Av",
+  "borough": "Bronx",
+  "lines": [
+   "6"
   ],
   "mta_ids": [
    "612"
   ],
-  "match": "exact"
+  "aliases": [
+   "whitlock-avenue"
+  ]
  },
  {
-  "id": "wilson-avenue",
-  "name": "Wilson Avenue",
+  "id": "wilson-av-l",
+  "name": "Wilson Av",
   "borough": "Brooklyn",
   "lines": [
-   "Canarsie Line"
+   "L"
   ],
   "mta_ids": [
    "L20"
   ],
-  "match": "exact"
+  "aliases": [
+   "wilson-avenue"
+  ]
  },
  {
-  "id": "winthrop-street",
-  "name": "Winthrop Street",
+  "id": "winthrop-st-2-5",
+  "name": "Winthrop St",
   "borough": "Brooklyn",
   "lines": [
-   "Nostrand Avenue Line"
+   "2",
+   "5"
   ],
   "mta_ids": [
    "243"
   ],
-  "match": "exact"
+  "aliases": [
+   "winthrop-street"
+  ]
  },
  {
-  "id": "woodhaven-boulevard",
-  "name": "Woodhaven Boulevard",
+  "id": "woodhaven-blvd-e-f-m-r",
+  "name": "Woodhaven Blvd",
   "borough": "Queens",
   "lines": [
-   "Jamaica Line",
-   "Queens Boulevard Line"
+   "E",
+   "F",
+   "M",
+   "R"
   ],
   "mta_ids": [
-   "G11",
-   "J15"
+   "G11"
   ],
-  "match": "exact"
+  "aliases": []
  },
  {
-  "id": "woodlawn",
-  "name": "Woodlawn†",
-  "borough": "The Bronx",
+  "id": "woodhaven-blvd-j-z",
+  "name": "Woodhaven Blvd",
+  "borough": "Queens",
   "lines": [
-   "Jerome Avenue Line"
+   "J",
+   "Z"
+  ],
+  "mta_ids": [
+   "J15"
+  ],
+  "aliases": []
+ },
+ {
+  "id": "woodlawn-4",
+  "name": "Woodlawn",
+  "borough": "Bronx",
+  "lines": [
+   "4"
   ],
   "mta_ids": [
    "401"
   ],
-  "match": "exact"
+  "aliases": [
+   "woodlawn"
+  ]
  },
  {
-  "id": "york-street",
-  "name": "York Street",
+  "id": "york-st-f",
+  "name": "York St",
   "borough": "Brooklyn",
   "lines": [
-   "Sixth Avenue Line"
+   "F"
   ],
   "mta_ids": [
    "F18"
   ],
-  "match": "exact"
+  "aliases": [
+   "york-street"
+  ]
  },
  {
-  "id": "zerega-avenue",
-  "name": "Zerega Avenue",
-  "borough": "The Bronx",
+  "id": "zerega-av-6",
+  "name": "Zerega Av",
+  "borough": "Bronx",
   "lines": [
-   "Pelham Line"
+   "6"
   ],
   "mta_ids": [
    "606"
   ],
-  "match": "exact"
+  "aliases": [
+   "zerega-avenue"
+  ]
  }
 ]
