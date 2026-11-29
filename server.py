@@ -5,9 +5,9 @@ Pulls the MTA live GTFS-realtime feeds, extracts arrivals for the chosen
 station's platforms, and serves them as JSON plus a full-screen HTML page.
 
 Setup (once):  python build_stations.py      -> creates stations.json (MTA platforms)
-               python build_wiki_index.py   -> creates station_index.json (Wikipedia names -> MTA ids)
+               python build_index.py        -> creates station_index.json (one entry per complex)
 Run:           python server.py
-Open:          http://localhost:8000/?station=30th-avenue   (30 Av)
+Open:          http://localhost:8000/?station=30-av-n-w     (30 Av)
                http://localhost:8000/               (picker; remembers your choice)
 
 Optional: set MTA_API_KEY in the environment if the MTA ever requires one.
@@ -36,10 +36,11 @@ GRACE_SECONDS = 30          # keep a train for 30s after its scheduled arrival
 PORT = int(os.environ.get("PORT", "8000"))
 HERE = Path(__file__).resolve().parent
 
-MTA_STATIONS = {}   # MTA complex id (e.g. "R04") -> platforms, from stations.json
-INDEX = []          # Wikipedia station list, cross-referenced to MTA ids
+MTA_STATIONS = {}   # MTA station id (e.g. "R04") -> platforms, from stations.json
+INDEX = []          # picker entries, one per station complex
 INDEX_BY_ID = {}    # index id (e.g. "30-av") -> entry
-MTA_TO_INDEX = {}   # MTA complex id -> index id, so old ?station=R04 links still work
+MTA_TO_INDEX = {}   # MTA station id -> index id, so ?station=R04 links work
+ALIASES = {}        # old URL name -> index id, so earlier links still work
 _cache = {"at": 0.0, "feeds": None, "errors": []}
 _lock = threading.Lock()
 
@@ -48,7 +49,7 @@ def load_stations():
     mta_path = HERE / "stations.json"
     index_path = HERE / "station_index.json"
     if not mta_path.exists() or not index_path.exists():
-        raise SystemExit("Missing data files. Run: python build_stations.py, then python build_wiki_index.py")
+        raise SystemExit("Missing data files. Run: python build_stations.py, then python build_index.py")
     for s in json.loads(mta_path.read_text(encoding="utf-8")):
         MTA_STATIONS[s["id"]] = s
     INDEX.extend(json.loads(index_path.read_text(encoding="utf-8")))
@@ -56,12 +57,16 @@ def load_stations():
         INDEX_BY_ID[entry["id"]] = entry
         for mid in entry["mta_ids"]:
             MTA_TO_INDEX.setdefault(mid, entry["id"])
+        for alias in entry.get("aliases", []):
+            ALIASES[alias] = entry["id"]
 
 
 def resolve_station(station_key):
-    """Accept an index id, or an MTA complex id for backward compatibility."""
+    """Accept an index id, an old URL name, or an MTA station id."""
     if station_key in INDEX_BY_ID:
         return INDEX_BY_ID[station_key]
+    if station_key in ALIASES:
+        return INDEX_BY_ID[ALIASES[station_key]]
     if station_key in MTA_TO_INDEX:
         return INDEX_BY_ID[MTA_TO_INDEX[station_key]]
     return None
@@ -103,8 +108,9 @@ def build_arrivals(entry, count=PER_PLATFORM):
     platform_ids = {}
     for c in complexes:
         for p in c["platforms"]:
-            # Several MTA complexes can share one Wikipedia name; say which one each platform is in.
-            label = p["label"] if len(complexes) == 1 else f"{c['name']} · {p['label']}"
+            # A complex has several stations; say which one each platform is in.
+            where = f"{c['name']} ({' '.join(c['routes'])})"
+            label = p["label"] if len(complexes) == 1 else f"{where} · {p['label']}"
             platform_ids[p["stop_id"]] = label
     feeds, errors = get_feeds()
     now = time.time()
@@ -147,7 +153,8 @@ class Handler(BaseHTTPRequestHandler):
         if parsed.path == "/api/stations":
             body = json.dumps([
                 {"id": e["id"], "name": e["name"], "borough": e["borough"],
-                 "lines": e["lines"], "live": bool(e["mta_ids"])}
+                 "lines": e["lines"], "live": bool(e["mta_ids"]),
+                 "keys": [e["id"], *e.get("aliases", []), *e["mta_ids"]]}
                 for e in INDEX
             ]).encode()
             return self._send(200, "application/json", body)

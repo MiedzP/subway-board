@@ -122,7 +122,7 @@
   const $ = id => document.getElementById(id);
   const grid = $("grid"), clockEl = $("clock"), statusEl = $("status");
   const nameEl = $("station-name"), input = $("station-input"), resultsEl = $("results");
-  let stations = [];          // [{id, name, borough, lines, live}]
+  let stations = [];          // [{id, name, borough, lines, live, keys}]
   let matches = [];           // current search results
   let activeIdx = 0;
   let stationId = null;
@@ -187,9 +187,13 @@
     render();
   }
 
-  function setStation(id, { push = true } = {}) {
-    const st = stations.find(s => s.id === id);
+  // A saved or linked station may use an id, an old URL name or an MTA station id.
+  function findStation(key) { return stations.find(s => s.keys.includes(key)); }
+
+  function setStation(key, { push = true } = {}) {
+    const st = findStation(key);
     if (!st) return false;
+    const id = st.id;
     stationId = id;
     data = null;
     input.value = "";
@@ -202,15 +206,23 @@
     return true;
   }
 
+  // "30th Avenue" and "30 Av" should find the same station.
+  const SHORT = { avenue: "av", avenues: "avs", street: "st", streets: "sts", boulevard: "blvd",
+                  road: "rd", parkway: "pkwy", square: "sq", heights: "hts", center: "ctr" };
+  function normalize(text) {
+    return text.toLowerCase().replace(/\b(\d+)(st|nd|rd|th)\b/g, "$1")
+      .replace(/[a-z]+/g, w => Object.hasOwn(SHORT, w) ? SHORT[w] : w);
+  }
+
   // Search: every word typed must appear in the name, lines or borough. Names starting with the query rank first.
   function searchStations(query) {
-    const words = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const words = normalize(query.trim()).split(/\s+/).filter(Boolean);
     if (!words.length) return [];
     const scored = [];
     for (const s of stations) {
-      const hay = `${s.name} ${s.lines.join(" ")} ${s.borough}`.toLowerCase();
+      const hay = normalize(`${s.name} ${s.lines.join(" ")} ${s.borough} ${s.keys.filter(k => k.includes("-")).join(" ").replace(/-/g, " ")}`);
       if (!words.every(w => hay.includes(w))) continue;
-      const score = s.name.toLowerCase().startsWith(words[0]) ? 0 : 1;
+      const score = normalize(s.name).startsWith(words[0]) ? 0 : 1;
       scored.push({ s, score });
     }
     scored.sort((a, b) => a.score - b.score || a.s.name.localeCompare(b.s.name));
@@ -278,7 +290,7 @@
     }
     const fromUrl = new URLSearchParams(location.search).get("station");
     const start = [fromUrl, storeGet(LAST_KEY), "30th-avenue"]
-      .find(id => id && stations.some(s => s.id === id));
+      .find(key => key && findStation(key));
     if (start) setStation(start, { push: !fromUrl });
     setInterval(loadArrivals, REFRESH_MS);
   }
